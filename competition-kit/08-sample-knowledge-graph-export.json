@@ -1,0 +1,3091 @@
+{
+  "exportedAt": "2026-12-19T08:33:33.890Z",
+  "note": "Sample knowledge graph dataset. Every entry is flagged isSample: true and status: needs_review until verified against official sources.",
+  "counts": {
+    "sources": 8,
+    "entities": 11,
+    "facts": 12,
+    "alumniJourneys": 4,
+    "arrivalTasks": 30,
+    "glossaryTerms": 20,
+    "costItems": 10,
+    "scamRedFlags": 12,
+    "safetyContacts": 3,
+    "communityThreads": 5
+  },
+  "dataset": {
+    "sources": [
+      {
+        "id": "src_csc",
+        "title": "Sample: Scholarship Portal Overview",
+        "publisher": "National Scholarship Council (Sample Placeholder)",
+        "url": "https://example.org/sanad-sample/scholarship-portal",
+        "type": "government",
+        "language": "en",
+        "lastVerified": "2026-08-15",
+        "isSample": true
+      },
+      {
+        "id": "src_hust",
+        "title": "Sample: HUST International Admission Guide",
+        "publisher": "Huazhong University of Science and Technology (Sample)",
+        "url": "https://example.org/sanad-sample/hust-international-guide",
+        "type": "university",
+        "language": "en",
+        "lastVerified": "2026-09-10",
+        "isSample": true
+      },
+      {
+        "id": "src_tsinghua",
+        "title": "Sample: Tsinghua Graduate Admissions Reference",
+        "publisher": "Tsinghua University (Sample Placeholder)",
+        "url": "https://example.org/sanad-sample/tsinghua-admissions",
+        "type": "university",
+        "language": "en",
+        "lastVerified": "2026-07-01",
+        "isSample": true
+      },
+      {
+        "id": "src_scu",
+        "title": "Sample: Sichuan University Study Guide",
+        "publisher": "Sichuan University (Sample Placeholder)",
+        "url": "https://example.org/sanad-sample/scu-study-guide",
+        "type": "university",
+        "language": "zh",
+        "lastVerified": "2026-06-20",
+        "isSample": true
+      },
+      {
+        "id": "src_visa",
+        "title": "Sample: Student Visa (X1/X2) Checklist",
+        "publisher": "Consular Notice Placeholder",
+        "url": "https://example.org/sanad-sample/student-visa-checklist",
+        "type": "official",
+        "language": "en",
+        "lastVerified": "2026-08-01",
+        "isSample": true
+      },
+      {
+        "id": "src_arrival",
+        "title": "Sample: Residence Permit & Registration Steps",
+        "publisher": "Local Exit-Entry Placeholder",
+        "url": "https://example.org/sanad-sample/residence-permit-steps",
+        "type": "official",
+        "language": "zh",
+        "lastVerified": "2026-07-12",
+        "isSample": true
+      },
+      {
+        "id": "src_alumni_notes",
+        "title": "Sample: Anonymized Alumni Experience Logs",
+        "publisher": "Sanad Sample Community Archive",
+        "url": "https://example.org/sanad-sample/alumni-notes",
+        "type": "alumni",
+        "language": "en",
+        "lastVerified": "2026-10-02",
+        "isSample": true
+      },
+      {
+        "id": "src_safety",
+        "title": "Sample: Student Anti-Fraud Advisory",
+        "publisher": "Community Safety Placeholder",
+        "url": "https://example.org/sanad-sample/anti-fraud-advisory",
+        "type": "community",
+        "language": "ur",
+        "lastVerified": "2026-05-18",
+        "isSample": true
+      }
+    ],
+    "entities": [
+      {
+        "id": "uni_hust",
+        "type": "university",
+        "name": {
+          "en": "Huazhong University of Science and Technology (HUST)",
+          "ur": "ہواژونگ یونیورسٹی آف سائنس اینڈ ٹیکنالوجی (HUST)",
+          "zh": "华中科技大学"
+        },
+        "description": {
+          "en": "Sample profile: Comprehensive research university in Wuhan known for engineering, computing, and medicine.",
+          "ur": "نمونہ پروفائل: ووہان کی تحقیقی یونیورسٹی جو انجینئرنگ، کمپیوٹنگ اور میڈیسن کے لیے معروف ہے۔",
+          "zh": "示例档案：位于武汉的综合性研究型大学，以工科、计算机与医学见长。"
+        },
+        "attributes": {
+          "cityId": "city_wuhan",
+          "city": "Wuhan",
+          "tuitionSample": "CNY 25,000–38,000 / year (sample)",
+          "deadlineSample": "March 15 (sample placeholder)",
+          "levels": [
+            "bachelors",
+            "masters",
+            "phd"
+          ],
+          "programs": [
+            "Computer Science",
+            "Mechanical Engineering",
+            "Clinical Medicine",
+            "Electrical Engineering"
+          ],
+          "admissionSteps": [
+            "Check official program eligibility and language requirement",
+            "Prepare transcripts, degree certificates, and study plan",
+            "Submit online university portal application",
+            "Track official admission notice and JW form status"
+          ],
+          "sourceId": "src_hust"
+        },
+        "isSample": true
+      },
+      {
+        "id": "uni_tsinghua",
+        "type": "university",
+        "name": {
+          "en": "Tsinghua University",
+          "ur": "سنگھوا یونیورسٹی",
+          "zh": "清华大学"
+        },
+        "description": {
+          "en": "Sample profile: Major research institution in Beijing offering English- and Chinese-taught degree tracks.",
+          "ur": "نمونہ پروفائل: بیجنگ کا اہم تحقیقی ادارہ جہاں انگریزی اور چینی میں پروگرام دستیاب ہیں۔",
+          "zh": "示例档案：位于北京的重点研究型大学，提供中英文授课项目。"
+        },
+        "attributes": {
+          "cityId": "city_beijing",
+          "city": "Beijing",
+          "tuitionSample": "CNY 26,000–40,000 / year (sample)",
+          "deadlineSample": "February 28 (sample placeholder)",
+          "levels": [
+            "bachelors",
+            "masters",
+            "phd"
+          ],
+          "programs": [
+            "Data Science",
+            "Environmental Engineering",
+            "Architecture",
+            "Economics"
+          ],
+          "admissionSteps": [
+            "Confirm faculty track and language proficiency criteria",
+            "Obtain recommendation letters on official letterhead",
+            "Submit application through the official admissions portal",
+            "Attend online interview if shortlisted"
+          ],
+          "sourceId": "src_tsinghua"
+        },
+        "isSample": true
+      },
+      {
+        "id": "uni_scu",
+        "type": "university",
+        "name": {
+          "en": "Sichuan University",
+          "ur": "سیچوان یونیورسٹی",
+          "zh": "四川大学"
+        },
+        "description": {
+          "en": "Sample profile: Large public university in Chengdu with strong humanities, science, and biomedical programs.",
+          "ur": "نمونہ پروفائل: چنگڈو کی بڑی سرکاری یونیورسٹی جو سائنس اور بائیو میڈیکل شعبوں کے لیے جانی جاتی ہے۔",
+          "zh": "示例档案：位于成都的综合性大学，涵盖理工、医学与人文学科。"
+        },
+        "attributes": {
+          "cityId": "city_chengdu",
+          "city": "Chengdu",
+          "tuitionSample": "CNY 20,000–32,000 / year (sample)",
+          "deadlineSample": "May 10 (sample placeholder)",
+          "levels": [
+            "bachelors",
+            "masters",
+            "phd"
+          ],
+          "programs": [
+            "Software Engineering",
+            "Biomedical Science",
+            "International Business",
+            "Chemistry"
+          ],
+          "admissionSteps": [
+            "Select degree track and confirm English or Chinese instruction",
+            "Upload notarized academic transcripts and passport copy",
+            "Complete online application before the published deadline",
+            "Confirm scholarship nomination separately if applying for aid"
+          ],
+          "sourceId": "src_scu"
+        },
+        "isSample": true
+      },
+      {
+        "id": "sch_csc",
+        "type": "scholarship",
+        "name": {
+          "en": "Chinese Government Scholarship (CSC — Sample)",
+          "ur": "چینی سرکاری اسکالرشپ (CSC — نمونہ)",
+          "zh": "中国政府奖学金（示例）"
+        },
+        "description": {
+          "en": "Sample overview: National scholarship program supporting tuition, dormitory, medical insurance, and stipend pathways.",
+          "ur": "نمونہ تعارف: قومی اسکالرشپ پروگرام جو ٹیوشن، ہاسٹل، انشورنس اور وظیفے کی مدد فراہم کرتا ہے۔",
+          "zh": "示例说明：国家级奖学金类别，通常覆盖学费、住宿、医保与生活补助参考项。"
+        },
+        "attributes": {
+          "levels": [
+            "bachelors",
+            "masters",
+            "phd"
+          ],
+          "fields": [
+            "Engineering",
+            "Computer Science",
+            "Medicine",
+            "Sciences",
+            "Economics"
+          ],
+          "deadlineDate": "2027-02-20",
+          "eligibilitySample": "Non-Chinese citizens meeting degree and health guidelines (verify officially)",
+          "coverageSample": "Tuition, campus dorm, insurance, monthly stipend (confirm current year table)",
+          "sourceId": "src_csc"
+        },
+        "isSample": true
+      },
+      {
+        "id": "sch_uni",
+        "type": "scholarship",
+        "name": {
+          "en": "University / Provincial Tuition Scholarship (Sample)",
+          "ur": "یونیورسٹی / صوبائی ٹیوشن اسکالرشپ (نمونہ)",
+          "zh": "高校/省级奖学金（示例）"
+        },
+        "description": {
+          "en": "Sample overview: Partial or full tuition awards managed directly by participating universities or provinces.",
+          "ur": "نمونہ تعارف: جزوی یا مکمل ٹیوشن اسکالرشپ جو یونیورسٹی یا صوبائی سطح پر دی جاتی ہے۔",
+          "zh": "示例说明：由高校或地方政府设立的部分或全额学费资助项目。"
+        },
+        "attributes": {
+          "levels": [
+            "bachelors",
+            "masters",
+            "phd"
+          ],
+          "fields": [
+            "Engineering",
+            "Software Engineering",
+            "Business",
+            "Data Science"
+          ],
+          "deadlineDate": "2027-04-15",
+          "eligibilitySample": "Varies by university; review annual official call",
+          "coverageSample": "Partial or full tuition reduction (varies by tier)",
+          "sourceId": "src_hust"
+        },
+        "isSample": true
+      },
+      {
+        "id": "city_wuhan",
+        "type": "city",
+        "name": {
+          "en": "Wuhan",
+          "ur": "ووہان",
+          "zh": "武汉"
+        },
+        "description": {
+          "en": "Sample city guide: Major university hub in Hubei with metro transit, lakes, and moderate student living expenses.",
+          "ur": "نمونہ شہری گائیڈ: صوبہ ہوبی کا تعلیمی مرکز، میٹرو سہولت اور معتدل طلبہ اخراجات۔",
+          "zh": "示例城市指南：湖北省高校聚集城市，轨道交通便利，学生生活成本适中。"
+        },
+        "attributes": {
+          "image": "/src/assets/images/city_wuhan_1797666178232.jpg",
+          "monthlyRangeSample": "CNY 1,800–3,200",
+          "neighborhoods": [
+            "Optics Valley (Guanggu)",
+            "East Lake area",
+            "Hongshan District"
+          ],
+          "transport": "Metro network, campus shuttles, shared bicycles",
+          "essentials": [
+            "University campus card",
+            "Metro QR transit app",
+            "Halal dining locations near campus"
+          ],
+          "sourceId": "src_hust"
+        },
+        "isSample": true
+      },
+      {
+        "id": "city_beijing",
+        "type": "city",
+        "name": {
+          "en": "Beijing",
+          "ur": "بیجنگ",
+          "zh": "北京"
+        },
+        "description": {
+          "en": "Sample city guide: Capital city with leading research universities, extensive transit, and higher rent ranges.",
+          "ur": "نمونہ شہری گائیڈ: دارالحکومت، اعلیٰ تحقیقی یونیورسٹیاں اور نسبتاً زیادہ رہائشی اخراجات۔",
+          "zh": "示例城市指南：首都城市，科研高校集中，交通发达，住宿费用相对较高。"
+        },
+        "attributes": {
+          "image": "/src/assets/images/city_beijing_1797666179067.jpg",
+          "monthlyRangeSample": "CNY 2,600–4,800",
+          "neighborhoods": [
+            "Wudaokou",
+            "Haidian District",
+            "Zhongguancun"
+          ],
+          "transport": "Extensive subway lines, suburban rail, bus network",
+          "essentials": [
+            "Winter coat preparation",
+            "Embassy proximity info",
+            "Subway card setup"
+          ],
+          "sourceId": "src_tsinghua"
+        },
+        "isSample": true
+      },
+      {
+        "id": "city_chengdu",
+        "type": "city",
+        "name": {
+          "en": "Chengdu",
+          "ur": "چنگڈو",
+          "zh": "成都"
+        },
+        "description": {
+          "en": "Sample city guide: Southwestern tech and academic center with mild climate and affordable student dining.",
+          "ur": "نمونہ شہری گائیڈ: جنوب مغربی تعلیمی مرکز، معتدل موسم اور مناسب خوراک اخراجات۔",
+          "zh": "示例城市指南：西南科教中心，气候温和，生活节奏舒适，餐饮选择丰富。"
+        },
+        "attributes": {
+          "image": "/src/assets/images/city_chengdu_1797666179617.jpg",
+          "monthlyRangeSample": "CNY 1,700–3,000",
+          "neighborhoods": [
+            "Wuhou District",
+            "Wangjiang area",
+            "Jiang’an campus area"
+          ],
+          "transport": "Metro lines, regional high-speed rail, bike lanes",
+          "essentials": [
+            "Local SIM setup",
+            "Mild-winter clothing",
+            "Campus registration office map"
+          ],
+          "sourceId": "src_scu"
+        },
+        "isSample": true
+      },
+      {
+        "id": "visa_x1",
+        "type": "visa_step",
+        "name": {
+          "en": "X1 Student Visa & JW201/JW202 Form",
+          "ur": "X1 اسٹوڈنٹ ویزا اور JW201/JW202 فارم",
+          "zh": "X1 学习签证与 JW201/JW202 表"
+        },
+        "description": {
+          "en": "Sample step: Long-term study visa pathway for programs longer than 180 days, followed by residence permit conversion.",
+          "ur": "نمونہ مرحلہ: 180 دن سے زائد تعلیم کے لیے طویل مدتی ویزا اور پھر رہائشی پرمٹ میں تبدیلی۔",
+          "zh": "示例步骤：适用于学习时间超过180天的长期学习签证，抵华后需办理居留许可。"
+        },
+        "attributes": {
+          "sourceId": "src_visa"
+        },
+        "isSample": true
+      },
+      {
+        "id": "visa_residence",
+        "type": "visa_step",
+        "name": {
+          "en": "Police Registration & Residence Permit",
+          "ur": "پولیس رجسٹریشن اور رہائشی پرمٹ",
+          "zh": "住宿登记与居留许可"
+        },
+        "description": {
+          "en": "Sample step: Temporary accommodation registration after arrival and X1 conversion to a residence permit within 30 days.",
+          "ur": "نمونہ مرحلہ: آمد کے بعد عارضی رہائش کی رجسٹریشن اور 30 دن کے اندر رہائشی پرمٹ کا حصول۔",
+          "zh": "示例步骤：抵华后及时完成住宿登记，并在规定期限内换发学习类居留许可。"
+        },
+        "attributes": {
+          "sourceId": "src_arrival"
+        },
+        "isSample": true
+      },
+      {
+        "id": "org_exit_entry",
+        "type": "organization",
+        "name": {
+          "en": "Exit-Entry Administration Office",
+          "ur": "ایگزٹ اینٹری ایڈمنسٹریشن دفتر",
+          "zh": "出入境管理局"
+        },
+        "description": {
+          "en": "Sample entity: Municipal office responsible for student residence permit issuance and renewals.",
+          "ur": "نمونہ ادارہ: مقامی دفتر جو طلبہ کے رہائشی پرمٹ جاری اور تجدید کرتا ہے۔",
+          "zh": "示例机构：负责办理学生居留许可签发与延期的市政部门。"
+        },
+        "attributes": {
+          "sourceId": "src_arrival"
+        },
+        "isSample": true
+      }
+    ],
+    "facts": [
+      {
+        "id": "fact_hust_city",
+        "statement": {
+          "en": "Sample: Huazhong University of Science and Technology (HUST) is located in Wuhan, Hubei Province.",
+          "ur": "نمونہ: ہواژونگ یونیورسٹی آف سائنس اینڈ ٹیکنالوجی (HUST) صوبہ ہوبی کے شہر ووہان میں واقع ہے۔",
+          "zh": "示例：华中科技大学位于湖北省武汉市。"
+        },
+        "subjectId": "uni_hust",
+        "relation": "located_in",
+        "objectId": "city_wuhan",
+        "sourceIds": [
+          "src_hust"
+        ],
+        "status": "needs_review",
+        "confidence": 0.7,
+        "lastVerified": "2026-09-10",
+        "corridor": "PK-CN",
+        "isSample": true
+      },
+      {
+        "id": "fact_hust_csc",
+        "statement": {
+          "en": "Sample: HUST accepts scholarship-linked applications through its international admissions portal; confirm yearly quotas and deadlines directly.",
+          "ur": "نمونہ: HUST اپنے بین الاقوامی پورٹل کے ذریعے اسکالرشپ درخواستیں وصول کرتا ہے؛ سالانہ آخری تاریخ سرکاری سائٹ سے تصدیق کریں۔",
+          "zh": "示例：华中科技大学通过国际招生门户受理奖学金相关申请，请以当年官方简章为准。"
+        },
+        "subjectId": "uni_hust",
+        "relation": "accepts_scholarship",
+        "objectId": "sch_csc",
+        "sourceIds": [
+          "src_hust",
+          "src_csc"
+        ],
+        "status": "needs_review",
+        "confidence": 0.65,
+        "lastVerified": "2026-09-10",
+        "corridor": "PK-CN",
+        "isSample": true
+      },
+      {
+        "id": "fact_tsinghua_city",
+        "statement": {
+          "en": "Sample: Tsinghua University is situated in Beijing and publishes annual English- and Chinese-taught graduate program lists.",
+          "ur": "نمونہ: سنگھوا یونیورسٹی بیجنگ میں واقع ہے اور سالانہ پروگراموں کی فہرست شائع کرتی ہے۔",
+          "zh": "示例：清华大学位于北京，每年发布中英文授课研究生招生目录。"
+        },
+        "subjectId": "uni_tsinghua",
+        "relation": "located_in",
+        "objectId": "city_beijing",
+        "sourceIds": [
+          "src_tsinghua"
+        ],
+        "status": "needs_review",
+        "confidence": 0.7,
+        "lastVerified": "2026-07-01",
+        "corridor": "PK-CN",
+        "isSample": true
+      },
+      {
+        "id": "fact_scu_city",
+        "statement": {
+          "en": "Sample: Sichuan University is located in Chengdu and offers multiple degree levels including engineering and biomedical sciences.",
+          "ur": "نمونہ: سیچوان یونیورسٹی چنگڈو میں واقع ہے اور انجینئرنگ اور بائیو میڈیکل پروگرام پیش کرتی ہے۔",
+          "zh": "示例：四川大学位于成都，开设有工程与生物医学等多层次学位项目。"
+        },
+        "subjectId": "uni_scu",
+        "relation": "located_in",
+        "objectId": "city_chengdu",
+        "sourceIds": [
+          "src_scu"
+        ],
+        "status": "needs_review",
+        "confidence": 0.7,
+        "lastVerified": "2026-06-20",
+        "corridor": "PK-CN",
+        "isSample": true
+      },
+      {
+        "id": "fact_visa_x1_docs",
+        "statement": {
+          "en": "Sample: X1 visa applications typically require an original admission notice, JW201/JW202 form, valid passport, and consular application form. Confirm the latest checklist with the visa center.",
+          "ur": "نمونہ: X1 ویزا درخواست کے لیے عموماً داخلہ لیٹر، JW201/JW202 فارم، پاسپورٹ اور ویزا فارم درکار ہوتے ہیں۔ تازہ فہرست کی تصدیق ویزا سینٹر سے کریں۔",
+          "zh": "示例：X1 签证申请通常需要录取通知书、JW201/JW202 表、有效护照及签证申请表，请向签证中心确认最新材料清单。"
+        },
+        "subjectId": "visa_x1",
+        "relation": "requires_documents",
+        "sourceIds": [
+          "src_visa"
+        ],
+        "status": "needs_review",
+        "confidence": 0.65,
+        "lastVerified": "2026-08-01",
+        "corridor": "PK-CN",
+        "isSample": true
+      },
+      {
+        "id": "fact_visa_no_guarantee",
+        "statement": {
+          "en": "Sample: No third-party agent can guarantee a student visa or scholarship approval; official decisions are made solely by embassies and universities.",
+          "ur": "نمونہ: کوئی بھی ایجنٹ ویزا یا اسکالرشپ کی گارنٹی نہیں دے سکتا؛ فیصلے صرف سفارت خانے اور یونیورسٹیاں کرتی ہیں۔",
+          "zh": "示例：任何第三方中介均无权保证出签或奖学金录取，最终决定仅由使领馆及高校作出。"
+        },
+        "subjectId": "visa_x1",
+        "relation": "official_rule",
+        "sourceIds": [
+          "src_visa",
+          "src_safety"
+        ],
+        "status": "needs_review",
+        "confidence": 0.75,
+        "lastVerified": "2026-08-01",
+        "corridor": "PK-CN",
+        "isSample": true
+      },
+      {
+        "id": "fact_residence_30d",
+        "statement": {
+          "en": "Sample: Students entering on an X1 visa must generally convert it to a residence permit at the Exit-Entry Administration within 30 days of entry.",
+          "ur": "نمونہ: X1 ویزا پر داخل ہونے والے طلبہ کو عموماً 30 دن کے اندر ایگزٹ اینٹری دفتر سے رہائشی پرمٹ بنوانا ہوتا ہے۔",
+          "zh": "示例：持 X1 签证入境的学生通常需在入境后 30 日内前往出入境管理局办理居留许可。"
+        },
+        "subjectId": "visa_residence",
+        "relation": "handled_by",
+        "objectId": "org_exit_entry",
+        "sourceIds": [
+          "src_arrival"
+        ],
+        "status": "needs_review",
+        "confidence": 0.7,
+        "lastVerified": "2026-07-12",
+        "corridor": "PK-CN",
+        "isSample": true
+      },
+      {
+        "id": "fact_police_reg",
+        "statement": {
+          "en": "Sample: Temporary accommodation registration with local police is required shortly after arrival (often within 24 hours); on-campus dorm offices usually guide residents.",
+          "ur": "نمونہ: آمد کے فوراً بعد (اکثر 24 گھنٹوں میں) مقامی پولیس کے پاس رہائش کی رجسٹریشن کرانا ضروری ہے۔",
+          "zh": "示例：抵华入住后需及时办理临时住宿登记（通常为 24 小时内），校内宿舍管理处通常会协助指引。"
+        },
+        "subjectId": "visa_residence",
+        "relation": "includes_step",
+        "sourceIds": [
+          "src_arrival"
+        ],
+        "status": "needs_review",
+        "confidence": 0.68,
+        "lastVerified": "2026-07-12",
+        "corridor": "PK-CN",
+        "isSample": true
+      },
+      {
+        "id": "fact_medical_exam",
+        "statement": {
+          "en": "Sample: Foreigner Physical Examination Form verification is commonly required during residence permit conversion; some students redo missing checks at the local travel health center.",
+          "ur": "نمونہ: رہائشی پرمٹ بنواتے وقت اکثر طبی معائنہ فارم کی تصدیق درکار ہوتی ہے اور بعض اوقات مقامی سینٹر میں ٹیسٹ دوبارہ ہوتا ہے۔",
+          "zh": "示例：办理居留许可时通常需核验体检证明，部分情况下需在当地国际旅行卫生保健中心复检。"
+        },
+        "subjectId": "visa_residence",
+        "relation": "requires_check",
+        "sourceIds": [
+          "src_arrival",
+          "src_alumni_notes"
+        ],
+        "status": "needs_review",
+        "corroboratingCount": 3,
+        "confidence": 0.62,
+        "lastVerified": "2026-10-02",
+        "corridor": "PK-CN",
+        "isSample": true
+      },
+      {
+        "id": "fact_csc_portal",
+        "statement": {
+          "en": "Sample: Scholarship applications and university deadlines should always be checked on the official portal rather than through forwarded social media flyers.",
+          "ur": "نمونہ: اسکالرشپ کی درخواستیں اور آخری تاریخیں ہمیشہ سرکاری پورٹل سے جانچیں، سوشل میڈیا پوسٹوں پر بھروسہ نہ کریں۔",
+          "zh": "示例：奖学金申请与截止日期应始终以官方门户信息为准，切勿轻信社交媒体转发海报。"
+        },
+        "subjectId": "sch_csc",
+        "relation": "application_rule",
+        "sourceIds": [
+          "src_csc"
+        ],
+        "status": "needs_review",
+        "confidence": 0.72,
+        "lastVerified": "2026-08-15",
+        "corridor": "PK-CN",
+        "isSample": true
+      },
+      {
+        "id": "fact_wuhan_living",
+        "statement": {
+          "en": "Sample: Alumni sample logs describe modest monthly food and local transit budgets in Wuhan when using campus canteens and the metro.",
+          "ur": "نمونہ: سابق طلبہ کے نمونہ نوٹس کے مطابق کیمپس کینٹین اور میٹرو استعمال کرنے پر ووہان میں ماہانہ اخراجات معتدل رہتے ہیں۔",
+          "zh": "示例：校友示例记录显示，在武汉使用校内食堂与地铁通勤时，日常饮食与交通开支相对适中。"
+        },
+        "subjectId": "city_wuhan",
+        "relation": "typical_living_cost",
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "status": "needs_review",
+        "corroboratingCount": 2,
+        "confidence": 0.58,
+        "lastVerified": "2026-10-02",
+        "corridor": "PK-CN",
+        "isSample": true
+      },
+      {
+        "id": "fact_bank_passport",
+        "statement": {
+          "en": "Sample: Opening a local bank account generally requires your passport, university enrollment letter, local phone number, and accommodation registration slip.",
+          "ur": "نمونہ: مقامی بینک اکاؤنٹ کھولنے کے لیے عموماً پاسپورٹ، یونیورسٹی داخلہ تصدیق، مقامی سم اور رہائشی رجسٹریشن درکار ہوتی ہے۔",
+          "zh": "示例：办理当地银行卡通常需携带护照、在读证明、本地手机号及住宿登记表。"
+        },
+        "subjectId": "city_wuhan",
+        "relation": "banking_step",
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "status": "needs_review",
+        "corroboratingCount": 3,
+        "confidence": 0.6,
+        "lastVerified": "2026-10-02",
+        "corridor": "PK-CN",
+        "isSample": true
+      }
+    ],
+    "alumniJourneys": [
+      {
+        "id": "alm_1",
+        "displayName": "Alumni A.K. (Sample)",
+        "originCountry": "Pakistan",
+        "destinationCountry": "China",
+        "universityId": "uni_hust",
+        "university": "Huazhong University of Science and Technology (HUST)",
+        "city": "Wuhan",
+        "level": "masters",
+        "field": "Computer Science",
+        "gpaBand": "3_5_to_3_7",
+        "budgetBand": "scholarship_only",
+        "languageLevel": "none",
+        "scholarship": "Chinese Government Scholarship (CSC — Sample)",
+        "scholarshipId": "sch_csc",
+        "timeline": [
+          {
+            "label": {
+              "en": "Contacted professors & prepared study plan",
+              "ur": "اساتذہ سے رابطہ اور اسٹڈی پلان تیاری",
+              "zh": "联系导师并准备研究计划"
+            },
+            "period": "Nov–Dec"
+          },
+          {
+            "label": {
+              "en": "Submitted portal applications",
+              "ur": "آن لائن پورٹل پر درخواستیں جمع",
+              "zh": "提交网申材料"
+            },
+            "period": "Jan–Feb"
+          },
+          {
+            "label": {
+              "en": "Received official notice & JW form",
+              "ur": "داخلہ لیٹر اور JW فارم وصولی",
+              "zh": "收到录取通知与 JW 表"
+            },
+            "period": "Jun–Jul"
+          },
+          {
+            "label": {
+              "en": "Arrived in Wuhan & residence permit",
+              "ur": "ووہان آمد اور رہائشی پرمٹ",
+              "zh": "抵汉并办理居留许可"
+            },
+            "period": "Sep"
+          }
+        ],
+        "costRanges": {
+          "tuitionPerYear": "Covered under sample award",
+          "livingPerMonth": "CNY 1,600–2,400 (sample)",
+          "initialSetup": "CNY 2,000–3,500 (sample)"
+        },
+        "lessons": [
+          {
+            "en": "Keep digital and printed copies of your physical exam and accommodation slip.",
+            "ur": "طبی معائنہ اور رہائشی رجسٹریشن کی ڈیجیٹل اور پرنٹ کاپیاں محفوظ رکھیں۔",
+            "zh": "体检证明和住宿登记表务必保留纸质与电子备份。"
+          },
+          {
+            "en": "Check official faculty pages directly before emailing supervisors.",
+            "ur": "اساتذہ کو ای میل کرنے سے پہلے سرکاری فیکلٹی صفحہ غور سے پڑھیں۔",
+            "zh": "联系导师前请先仔细阅读院系官方主页。"
+          }
+        ],
+        "consentConfirmed": true,
+        "sourceId": "src_alumni_notes",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "alm_2",
+        "displayName": "Alumni S.M. (Sample)",
+        "originCountry": "Pakistan",
+        "destinationCountry": "China",
+        "universityId": "uni_hust",
+        "university": "Huazhong University of Science and Technology (HUST)",
+        "city": "Wuhan",
+        "level": "bachelors",
+        "field": "Clinical Medicine",
+        "gpaBand": "3_5_to_3_7",
+        "budgetBand": "medium",
+        "languageLevel": "basic",
+        "scholarship": "University / Provincial Tuition Scholarship (Sample)",
+        "scholarshipId": "sch_uni",
+        "timeline": [
+          {
+            "label": {
+              "en": "Notarized high-school transcripts",
+              "ur": "تعلیمی اسناد کی تصدیق",
+              "zh": "公证高中成绩单"
+            },
+            "period": "Jan"
+          },
+          {
+            "label": {
+              "en": "Submitted HUST self/partial aid form",
+              "ur": "HUST اسکالرشپ فارم جمع کروایا",
+              "zh": "提交高校奖学金申请"
+            },
+            "period": "Mar"
+          },
+          {
+            "label": {
+              "en": "Completed X1 visa interview",
+              "ur": "X1 ویزا کارروائی مکمل کی",
+              "zh": "完成 X1 签证办理"
+            },
+            "period": "Aug"
+          },
+          {
+            "label": {
+              "en": "Campus dorm move-in & SIM card",
+              "ur": "ہاسٹل منتقلی اور مقامی سم",
+              "zh": "入住宿舍并办理电话卡"
+            },
+            "period": "Sep"
+          }
+        ],
+        "costRanges": {
+          "tuitionPerYear": "CNY 15,000–30,000 (sample)",
+          "livingPerMonth": "CNY 1,800–2,800 (sample)",
+          "initialSetup": "CNY 2,500–4,000 (sample)"
+        },
+        "lessons": [
+          {
+            "en": "Basic Mandarin phrases make campus registration and hospital visits much calmer.",
+            "ur": "بنیادی چینی الفاظ کیمپس اور ہسپتال کے کاموں کو بہت آسان بنا دیتے ہیں۔",
+            "zh": "掌握基础中文日常用语能大幅降低报到与就医沟通压力。"
+          }
+        ],
+        "consentConfirmed": true,
+        "sourceId": "src_alumni_notes",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "alm_3",
+        "displayName": "Alumni Z.R. (Sample)",
+        "originCountry": "Pakistan",
+        "destinationCountry": "China",
+        "universityId": "uni_tsinghua",
+        "university": "Tsinghua University",
+        "city": "Beijing",
+        "level": "phd",
+        "field": "Data Science",
+        "gpaBand": "3_8_plus",
+        "budgetBand": "scholarship_only",
+        "languageLevel": "hsk3_4",
+        "scholarship": "Chinese Government Scholarship (CSC — Sample)",
+        "scholarshipId": "sch_csc",
+        "timeline": [
+          {
+            "label": {
+              "en": "Drafted research proposal & papers",
+              "ur": "تحقیقی تجویز کی تیاری",
+              "zh": "准备研究计划与成果列表"
+            },
+            "period": "Oct–Dec"
+          },
+          {
+            "label": {
+              "en": "Faculty interview online",
+              "ur": "آن لائن انٹرویو",
+              "zh": "参加线上院系面试"
+            },
+            "period": "Feb"
+          },
+          {
+            "label": {
+              "en": "Confirmed funding allocation",
+              "ur": "اسکالرشپ کی تصدیق",
+              "zh": "确认资助名额"
+            },
+            "period": "Jun"
+          },
+          {
+            "label": {
+              "en": "Settled in Beijing Haidian",
+              "ur": "بیجنگ میں قیام",
+              "zh": "安顿于北京海淀区"
+            },
+            "period": "Sep"
+          }
+        ],
+        "costRanges": {
+          "tuitionPerYear": "Covered under sample award",
+          "livingPerMonth": "CNY 2,600–3,800 (sample)",
+          "initialSetup": "CNY 3,500–5,500 (sample)"
+        },
+        "lessons": [
+          {
+            "en": "Budget extra for Beijing winter clothing and off-campus deposits if moving out of dorms.",
+            "ur": "بیجنگ کی سردی کے کپڑوں اور اگر باہر رہیں تو ڈپازٹ کے لیے اضافی بجٹ رکھیں۔",
+            "zh": "北京冬季衣物以及校外租房押金需要提前预留预算。"
+          }
+        ],
+        "consentConfirmed": true,
+        "sourceId": "src_alumni_notes",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "alm_4",
+        "displayName": "Alumni H.T. (Sample)",
+        "originCountry": "Pakistan",
+        "destinationCountry": "China",
+        "universityId": "uni_scu",
+        "university": "Sichuan University",
+        "city": "Chengdu",
+        "level": "masters",
+        "field": "Software Engineering",
+        "gpaBand": "3_0_to_3_4",
+        "budgetBand": "low",
+        "languageLevel": "basic",
+        "scholarship": "University / Provincial Tuition Scholarship (Sample)",
+        "scholarshipId": "sch_uni",
+        "timeline": [
+          {
+            "label": {
+              "en": "Compared partial tuition awards",
+              "ur": "جزوی اسکالرشپ آپشنز کا موازنہ",
+              "zh": "对比高校部分奖学金"
+            },
+            "period": "Feb"
+          },
+          {
+            "label": {
+              "en": "Applied directly via SCU portal",
+              "ur": "براہ راست پورٹل پر درخواست",
+              "zh": "通过川大官网直接网申"
+            },
+            "period": "Apr"
+          },
+          {
+            "label": {
+              "en": "Opened bank card & transit app",
+              "ur": "بینک اکاؤنٹ اور ٹرانزٹ ایپ سیٹ اپ",
+              "zh": "办理银行卡与乘车码"
+            },
+            "period": "Sep"
+          }
+        ],
+        "costRanges": {
+          "tuitionPerYear": "CNY 10,000–22,000 (sample)",
+          "livingPerMonth": "CNY 1,500–2,300 (sample)",
+          "initialSetup": "CNY 1,800–3,000 (sample)"
+        },
+        "lessons": [
+          {
+            "en": "Applying directly without middlemen saved significant fees and reduced confusion.",
+            "ur": "ایجنٹ کے بغیر براہ راست درخواست دینے سے فیس اور الجھن دونوں بچیں۔",
+            "zh": "直接通过官网申请省下了中介费用，也减少了信息误差。"
+          }
+        ],
+        "consentConfirmed": true,
+        "sourceId": "src_alumni_notes",
+        "isSample": true,
+        "status": "needs_review"
+      }
+    ],
+    "arrivalTasks": [
+      {
+        "id": "task_1",
+        "phase": "pre_arrival",
+        "daysFromArrival": -45,
+        "title": {
+          "en": "Confirm official admission notice & JW form",
+          "ur": "داخلہ لیٹر اور JW فارم کی تصدیق",
+          "zh": "核对录取通知书与 JW 表"
+        },
+        "description": {
+          "en": "Check spelling of your full name, passport number, and program dates on official documents.",
+          "ur": "دستاویزات پر نام، پاسپورٹ نمبر اور تاریخوں کی تصدیق کریں۔",
+          "zh": "核对正式文件上的姓名拼写、护照号及报到日期。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Admission Notice",
+            "ur": "داخلہ لیٹر",
+            "zh": "录取通知书"
+          },
+          {
+            "en": "JW201 / JW202 Form",
+            "ur": "JW201/JW202 فارم",
+            "zh": "JW201/JW202表"
+          }
+        ],
+        "sourceIds": [
+          "src_visa"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_2",
+        "phase": "pre_arrival",
+        "daysFromArrival": -35,
+        "title": {
+          "en": "Complete physical examination form",
+          "ur": "طبی معائنہ فارم مکمل کریں",
+          "zh": "完成外国人体格检查表"
+        },
+        "description": {
+          "en": "Visit an authorized clinic and keep all stamped test reports with your passport.",
+          "ur": "مصدقہ کلینک سے ٹیسٹ کروائیں اور مہر شدہ رپورٹس ساتھ رکھیں۔",
+          "zh": "前往指定机构体检并保存加盖公章的报告。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Physical Examination Record",
+            "ur": "طبی معائنہ ریکارڈ",
+            "zh": "体格检查记录表"
+          }
+        ],
+        "sourceIds": [
+          "src_visa"
+        ],
+        "appliesTo": [
+          "all",
+          "health"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_3",
+        "phase": "pre_arrival",
+        "daysFromArrival": -30,
+        "title": {
+          "en": "Submit X1 student visa application",
+          "ur": "X1 اسٹوڈنٹ ویزا درخواست جمع کروائیں",
+          "zh": "递交 X1 学习签证申请"
+        },
+        "description": {
+          "en": "Apply through the official visa center using verified documents and keep the pickup slip.",
+          "ur": "سرکاری ویزا سینٹر سے درست دستاویزات کے ساتھ درخواست دیں۔",
+          "zh": "通过正规签证中心递交材料并保留回执。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Passport",
+            "ur": "پاسپورٹ",
+            "zh": "护照"
+          },
+          {
+            "en": "Visa Application Form",
+            "ur": "ویزا فارم",
+            "zh": "签证申请表"
+          }
+        ],
+        "sourceIds": [
+          "src_visa"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_4",
+        "phase": "pre_arrival",
+        "daysFromArrival": -20,
+        "title": {
+          "en": "Confirm campus dormitory or temporary housing",
+          "ur": "ہاسٹل یا عارضی رہائش کی بکنگ",
+          "zh": "确认校内宿舍或临时住宿"
+        },
+        "description": {
+          "en": "Verify your check-in window and dormitory office location before booking flights.",
+          "ur": "پرواز سے پہلے چیک ان کا وقت اور دفتر کا پتہ معلوم کریں۔",
+          "zh": "订票前确认宿舍报到窗口及办理地点。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Dorm Booking Confirmation",
+            "ur": "ہاسٹل بکنگ تصدیق",
+            "zh": "宿舍预订确认"
+          }
+        ],
+        "sourceIds": [
+          "src_hust"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_5",
+        "phase": "pre_arrival",
+        "daysFromArrival": -14,
+        "title": {
+          "en": "Prepare passport photos & notarized copies",
+          "ur": "پاسپورٹ تصاویر اور تصدیق شدہ کاپیاں",
+          "zh": "准备证件照及公证复印件"
+        },
+        "description": {
+          "en": "Pack digital backups and multiple printed sets of key academic and identity documents.",
+          "ur": "اہم دستاویزات کی پرنٹ اور ڈیجیٹل کاپیاں تیار رکھیں۔",
+          "zh": "准备纸质副本及电子云端备份。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "White-background Photos",
+            "ur": "سفید پس منظر تصاویر",
+            "zh": "白底证件照"
+          },
+          {
+            "en": "Notarized Transcripts",
+            "ur": "تصدیق شدہ اسناد",
+            "zh": "公证成绩单"
+          }
+        ],
+        "sourceIds": [
+          "src_visa"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_6",
+        "phase": "pre_arrival",
+        "daysFromArrival": -10,
+        "title": {
+          "en": "Plan initial cash & card buffer",
+          "ur": "ابتدائی نقدی اور کارڈ کا بندوبست",
+          "zh": "准备初始现金与支付方式"
+        },
+        "description": {
+          "en": "Carry modest cash for airport transit and first meals until a local bank account is active.",
+          "ur": "بینک اکاؤنٹ کھلنے تک ابتدائی اخراجات کے لیے مناسب رقم ساتھ رکھیں۔",
+          "zh": "在办理本地银行卡前预留少量现金用于交通与餐饮。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Passport",
+            "ur": "پاسپورٹ",
+            "zh": "护照"
+          }
+        ],
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "appliesTo": [
+          "all",
+          "banking"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_7",
+        "phase": "pre_arrival",
+        "daysFromArrival": -7,
+        "title": {
+          "en": "Note dietary & halal food options near campus",
+          "ur": "کیمپس کے قریب حلال خوراک کی معلومات",
+          "zh": "了解校内及周边清真餐饮"
+        },
+        "description": {
+          "en": "Save campus canteen maps and trusted student-reported food options before departure.",
+          "ur": "روانگی سے پہلے کیمپس کینٹین اور حلال کھانے کے مقامات نوٹ کر لیں۔",
+          "zh": "出发前标记校内清真食堂及周边餐饮位置。"
+        },
+        "requiredDocuments": [],
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "appliesTo": [
+          "dietary"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_8",
+        "phase": "pre_arrival",
+        "daysFromArrival": -3,
+        "title": {
+          "en": "Share itinerary with family & save offline pack",
+          "ur": "خاندان سے سفری تفصیل شیئر کریں",
+          "zh": "与家人同步行程并保存离线资料"
+        },
+        "description": {
+          "en": "Install Sanad offline and save your university international office address.",
+          "ur": "سند کو آف لائن محفوظ کریں اور یونیورسٹی کا پتہ لکھ لیں۔",
+          "zh": "保存离线访问并记录高校国际学生办公室地址。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Flight Itinerary",
+            "ur": "فلائٹ تفصیل",
+            "zh": "行程单"
+          }
+        ],
+        "sourceIds": [
+          "src_safety"
+        ],
+        "appliesTo": [
+          "all",
+          "family"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_9",
+        "phase": "week_1",
+        "daysFromArrival": 0,
+        "title": {
+          "en": "Arrival & airport-to-campus transit",
+          "ur": "آمد اور ایئرپورٹ سے کیمپس سفر",
+          "zh": "抵华及机场前往校园"
+        },
+        "description": {
+          "en": "Use official airport taxis, metro, or scheduled university pickup buses only.",
+          "ur": "صرف سرکاری ٹیکسی، میٹرو یا یونیورسٹی پک اپ استعمال کریں۔",
+          "zh": "仅乘坐正规出租车、地铁或学校接站班车。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Passport",
+            "ur": "پاسپورٹ",
+            "zh": "护照"
+          },
+          {
+            "en": "Admission Notice",
+            "ur": "داخلہ لیٹر",
+            "zh": "录取通知书"
+          }
+        ],
+        "sourceIds": [
+          "src_arrival"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_10",
+        "phase": "week_1",
+        "daysFromArrival": 1,
+        "title": {
+          "en": "Check in at dormitory & collect room key",
+          "ur": "ہاسٹل میں چیک ان اور چابی وصول کریں",
+          "zh": "办理宿舍入住并领取钥匙"
+        },
+        "description": {
+          "en": "Inspect room utilities, note meter rules, and keep your payment receipt.",
+          "ur": "کمرے کی سہولیات دیکھیں اور رسید سنبھال کر رکھیں۔",
+          "zh": "检查房间设施，了解水电缴费规则并保留收据。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Passport",
+            "ur": "پاسپورٹ",
+            "zh": "护照"
+          },
+          {
+            "en": "Dorm Receipt",
+            "ur": "ہاسٹل رسید",
+            "zh": "住宿缴费单"
+          }
+        ],
+        "sourceIds": [
+          "src_hust"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_11",
+        "phase": "week_1",
+        "daysFromArrival": 1,
+        "title": {
+          "en": "Complete temporary police accommodation registration",
+          "ur": "عارضی پولیس رہائش رجسٹریشن کروائیں",
+          "zh": "办理临时住宿登记"
+        },
+        "description": {
+          "en": "Register with local police promptly (often within 24 hours) and keep the stamped slip.",
+          "ur": "آمد کے فوراً بعد پولیس رجسٹریشن کروائیں اور مہر شدہ پرچی رکھیں۔",
+          "zh": "抵华后及时完成住宿登记并保管好登记表。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Accommodation Registration Slip",
+            "ur": "رہائشی رجسٹریشن پرچی",
+            "zh": "临时住宿登记表"
+          },
+          {
+            "en": "Passport",
+            "ur": "پاسپورٹ",
+            "zh": "护照"
+          }
+        ],
+        "sourceIds": [
+          "src_arrival"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_12",
+        "phase": "week_1",
+        "daysFromArrival": 2,
+        "title": {
+          "en": "University international office registration",
+          "ur": "یونیورسٹی انٹرنیشنل دفتر میں رجسٹریشن",
+          "zh": "前往高校国际处报到注册"
+        },
+        "description": {
+          "en": "Bring all originals for verification and receive your orientation schedule.",
+          "ur": "اصل دستاویزات تصدیق کے لیے ساتھ لے جائیں اور شیڈول حاصل کریں۔",
+          "zh": "携带原件完成核验并领取迎新日程。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Admission Notice",
+            "ur": "داخلہ لیٹر",
+            "zh": "录取通知书"
+          },
+          {
+            "en": "JW201 / JW202 Form",
+            "ur": "JW201/JW202 فارم",
+            "zh": "JW201/JW202表"
+          }
+        ],
+        "sourceIds": [
+          "src_hust"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_13",
+        "phase": "week_1",
+        "daysFromArrival": 3,
+        "title": {
+          "en": "Activate local mobile SIM card",
+          "ur": "مقامی موبائل سم فعال کریں",
+          "zh": "办理本地手机 SIM 卡"
+        },
+        "description": {
+          "en": "Use an authorized carrier branch with your passport; keep the number active for banking.",
+          "ur": "صرف مصدقہ برانچ سے پاسپورٹ پر سم لیں۔",
+          "zh": "持护照前往正规营业厅办理，用于后续银行绑定。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Passport",
+            "ur": "پاسپورٹ",
+            "zh": "护照"
+          }
+        ],
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "appliesTo": [
+          "all",
+          "banking"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_14",
+        "phase": "week_1",
+        "daysFromArrival": 4,
+        "title": {
+          "en": "Pick up campus ID & canteen card",
+          "ur": "کیمپس کارڈ اور کینٹین کارڈ حاصل کریں",
+          "zh": "领取校园一卡通"
+        },
+        "description": {
+          "en": "Activate library access, canteen payments, and dorm entry permissions.",
+          "ur": "لائبریری، کینٹین اور ہاسٹل داخلے کے لیے کارڈ فعال کریں۔",
+          "zh": "开通图书馆、食堂消费与宿舍门禁功能。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Student ID Notice",
+            "ur": "اسٹوڈنٹ آئی ڈی نوٹس",
+            "zh": "校园卡通知"
+          }
+        ],
+        "sourceIds": [
+          "src_hust"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_15",
+        "phase": "week_1",
+        "daysFromArrival": 5,
+        "title": {
+          "en": "Book health check verification appointment",
+          "ur": "طبی معائنہ تصدیق کا وقت لیں",
+          "zh": "预约体检证明核验"
+        },
+        "description": {
+          "en": "Confirm with the international office whether verification or re-examination is needed.",
+          "ur": "بین الاقوامی دفتر سے معلوم کریں کہ دوبارہ معائنہ ضروری ہے یا نہیں۔",
+          "zh": "向国际处确认是否需要复检及体检中心预约流程。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Physical Examination Record",
+            "ur": "طبی معائنہ ریکارڈ",
+            "zh": "体格检查记录表"
+          }
+        ],
+        "sourceIds": [
+          "src_arrival"
+        ],
+        "appliesTo": [
+          "all",
+          "health"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_16",
+        "phase": "week_1",
+        "daysFromArrival": 6,
+        "title": {
+          "en": "Send safe-arrival confirmation home",
+          "ur": "گھر خیریت کی اطلاع دیں",
+          "zh": "向家人报平安并保存紧急联系卡"
+        },
+        "description": {
+          "en": "Share your dorm address and official university office contact with family.",
+          "ur": "خاندان کو ہاسٹل کا پتہ اور یونیورسٹی دفتر کا رابطہ بھیجیں۔",
+          "zh": "将宿舍地址及学校办公室电话同步给家人。"
+        },
+        "requiredDocuments": [],
+        "sourceIds": [
+          "src_safety"
+        ],
+        "appliesTo": [
+          "family"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_17",
+        "phase": "month_1",
+        "daysFromArrival": 8,
+        "title": {
+          "en": "Open local student bank account",
+          "ur": "مقامی اسٹوڈنٹ بینک اکاؤنٹ کھولیں",
+          "zh": "办理学生本地银行卡"
+        },
+        "description": {
+          "en": "Bring passport, enrollment letter, phone number, and accommodation registration slip.",
+          "ur": "پاسپورٹ، داخلہ لیٹر، فون نمبر اور رہائشی پرچی ساتھ رکھیں۔",
+          "zh": "携带护照、在读证明、手机号与住宿登记表。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Enrollment Verification",
+            "ur": "داخلہ تصدیق خط",
+            "zh": "在读证明"
+          },
+          {
+            "en": "Accommodation Registration Slip",
+            "ur": "رہائشی رجسٹریشن پرچی",
+            "zh": "临时住宿登记表"
+          }
+        ],
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "appliesTo": [
+          "all",
+          "banking"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_18",
+        "phase": "month_1",
+        "daysFromArrival": 10,
+        "title": {
+          "en": "Link digital wallet & transit QR apps",
+          "ur": "ڈیجیٹل والٹ اور ٹرانزٹ ایپ لنک کریں",
+          "zh": "绑定移动支付与乘车码"
+        },
+        "description": {
+          "en": "Connect your local bank card for metro rides, groceries, and campus utilities.",
+          "ur": "میٹرو اور روزمرہ ادائیگیوں کے لیے بینک کارڈ منسلک کریں۔",
+          "zh": "绑定银行卡以便乘坐地铁和校园缴费。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Local Bank Card",
+            "ur": "مقامی بینک کارڈ",
+            "zh": "本地银行卡"
+          }
+        ],
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "appliesTo": [
+          "all",
+          "banking"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_19",
+        "phase": "month_1",
+        "daysFromArrival": 12,
+        "title": {
+          "en": "Complete medical insurance confirmation",
+          "ur": "طبی انشورنس کی تصدیق مکمل کریں",
+          "zh": "确认留学生医疗保险"
+        },
+        "description": {
+          "en": "Save your insurance policy number and know which campus clinic handles first visits.",
+          "ur": "انشورنس نمبر محفوظ رکھیں اور قریبی کلینک کی معلومات لیں۔",
+          "zh": "保存保单号并了解定点医院及校园门诊流程。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Insurance Certificate",
+            "ur": "انشورنس سرٹیفکیٹ",
+            "zh": "保险凭证"
+          }
+        ],
+        "sourceIds": [
+          "src_hust"
+        ],
+        "appliesTo": [
+          "all",
+          "health"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_20",
+        "phase": "month_1",
+        "daysFromArrival": 15,
+        "title": {
+          "en": "Attend health verification / re-exam visit",
+          "ur": "طبی مرکز کا دورہ مکمل کریں",
+          "zh": "前往保健中心完成体检核验"
+        },
+        "description": {
+          "en": "Fast if instructed before blood tests and keep the official certificate sealed.",
+          "ur": "اگر ہدایت ہو تو خالی پیٹ جائیں اور سرٹیفکیٹ محفوظ رکھیں۔",
+          "zh": "按要求空腹前往并保管官方出具的验证结果。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Physical Examination Record",
+            "ur": "طبی معائنہ ریکارڈ",
+            "zh": "体格检查记录表"
+          },
+          {
+            "en": "Passport",
+            "ur": "پاسپورٹ",
+            "zh": "护照"
+          }
+        ],
+        "sourceIds": [
+          "src_arrival"
+        ],
+        "appliesTo": [
+          "all",
+          "health"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_21",
+        "phase": "month_1",
+        "daysFromArrival": 20,
+        "title": {
+          "en": "Submit X1-to-residence-permit application",
+          "ur": "رہائشی پرمٹ کی درخواست جمع کروائیں",
+          "zh": "提交居留许可申请"
+        },
+        "description": {
+          "en": "Apply at the Exit-Entry Administration well before the 30-day entry window expires.",
+          "ur": "30 دن کی مدت ختم ہونے سے پہلے درخواست جمع کروائیں۔",
+          "zh": "务必在入境 30 日期限届满前前往出入境办理。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Passport",
+            "ur": "پاسپورٹ",
+            "zh": "护照"
+          },
+          {
+            "en": "Residence Permit Form",
+            "ur": "رہائشی پرمٹ فارم",
+            "zh": "居留许可申请表"
+          },
+          {
+            "en": "Health Verification Certificate",
+            "ur": "طبی تصدیق سرٹیفکیٹ",
+            "zh": "健康证明"
+          }
+        ],
+        "sourceIds": [
+          "src_arrival"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_22",
+        "phase": "month_1",
+        "daysFromArrival": 22,
+        "title": {
+          "en": "Finalize course registration & timetable",
+          "ur": "کورس رجسٹریشن اور ٹائم ٹیبل مکمل کریں",
+          "zh": "确认选课与学期课表"
+        },
+        "description": {
+          "en": "Verify credits with your academic advisor and note lab safety sessions.",
+          "ur": "ایڈوائزر کے ساتھ کریڈٹس کی تصدیق کریں۔",
+          "zh": "与导师核对学分并留意实验室安全培训。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Student ID",
+            "ur": "اسٹوڈنٹ آئی ڈی",
+            "zh": "学生证"
+          }
+        ],
+        "sourceIds": [
+          "src_hust"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_23",
+        "phase": "month_1",
+        "daysFromArrival": 25,
+        "title": {
+          "en": "Locate campus library & study spaces",
+          "ur": "لائبریری اور مطالعہ کے مقامات دیکھیں",
+          "zh": "熟悉图书馆与自习空间"
+        },
+        "description": {
+          "en": "Check borrowing rules, printing kiosks, and quiet evening study zones.",
+          "ur": "کتابیں لینے کے اصول اور پرنٹنگ کی سہولت دیکھیں۔",
+          "zh": "了解借阅规则、自助打印与晚间自习区。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Campus Card",
+            "ur": "کیمپس کارڈ",
+            "zh": "校园卡"
+          }
+        ],
+        "sourceIds": [
+          "src_hust"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_24",
+        "phase": "month_1",
+        "daysFromArrival": 28,
+        "title": {
+          "en": "Locate halal groceries & kitchen access",
+          "ur": "حلال راشن اور کچن سہولیات تلاش کریں",
+          "zh": "熟悉清真采购与厨房规定"
+        },
+        "description": {
+          "en": "Ask student peers for reliable shops and confirm dorm cooking safety rules.",
+          "ur": "ساتھی طلبہ سے مستند دکانوں اور ہاسٹل اصولوں کی معلومات لیں۔",
+          "zh": "向校友咨询可靠采买点并遵守宿舍用电规定。"
+        },
+        "requiredDocuments": [],
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "appliesTo": [
+          "dietary"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_25",
+        "phase": "month_3",
+        "daysFromArrival": 35,
+        "title": {
+          "en": "Collect passport with residence permit",
+          "ur": "رہائشی پرمٹ لگا ہوا پاسپورٹ وصول کریں",
+          "zh": "领取贴有居留许可的护照"
+        },
+        "description": {
+          "en": "Check expiration date and update police accommodation registration immediately if needed.",
+          "ur": "میعاد کی تاریخ دیکھیں اور ضرورت پر پولیس رجسٹریشن اپ ڈیٹ کریں۔",
+          "zh": "核对居留许可有效期，必要时更新住宿登记。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Pickup Receipt",
+            "ur": "وصولی رسید",
+            "zh": "领取回执"
+          }
+        ],
+        "sourceIds": [
+          "src_arrival"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_26",
+        "phase": "month_3",
+        "daysFromArrival": 42,
+        "title": {
+          "en": "Update accommodation slip after permit issue",
+          "ur": "نئے پرمٹ کے بعد رہائشی پرچی اپ ڈیٹ کریں",
+          "zh": "更新住宿登记信息"
+        },
+        "description": {
+          "en": "Many cities require an updated registration slip whenever passport visas or permits change.",
+          "ur": "کئی شہروں میں نیا پرمٹ ملنے پر رجسٹریشن اپ ڈیٹ کرنا ضروری ہوتا ہے۔",
+          "zh": "换发居留许可后，多数城市需重新办理住宿登记更新。"
+        },
+        "requiredDocuments": [
+          {
+            "en": "Accommodation Registration Slip",
+            "ur": "رہائشی رجسٹریشن پرچی",
+            "zh": "临时住宿登记表"
+          }
+        ],
+        "sourceIds": [
+          "src_arrival"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_27",
+        "phase": "month_3",
+        "daysFromArrival": 50,
+        "title": {
+          "en": "Set up monthly expense tracker",
+          "ur": "ماہانہ اخراجات کا جائزہ لیں",
+          "zh": "建立月度收支记录"
+        },
+        "description": {
+          "en": "Compare real first-month spending against your planned budget using local receipts.",
+          "ur": "پہلے مہینے کے حقیقی اخراجات کا اپنے بجٹ سے موازنہ کریں۔",
+          "zh": "根据首月实际消费记录复盘并调整预算。"
+        },
+        "requiredDocuments": [],
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "appliesTo": [
+          "all",
+          "banking"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_28",
+        "phase": "month_3",
+        "daysFromArrival": 60,
+        "title": {
+          "en": "Meet academic supervisor or mentor",
+          "ur": "اکیڈمک سپروائزر سے ملاقات کریں",
+          "zh": "与学术导师沟通阶段目标"
+        },
+        "description": {
+          "en": "Clarify semester milestones, lab access, and feedback schedules early.",
+          "ur": "سمسٹر کے اہداف اور تحقیق کی سمت پر ابتدائی بات کریں۔",
+          "zh": "确认本学期考核要求与科研进度安排。"
+        },
+        "requiredDocuments": [],
+        "sourceIds": [
+          "src_hust"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_29",
+        "phase": "month_3",
+        "daysFromArrival": 75,
+        "title": {
+          "en": "Check next scholarship renewal or review rules",
+          "ur": "اسکالرشپ تجدید کے اصول جانچیں",
+          "zh": "查看奖学金年度评审规则"
+        },
+        "description": {
+          "en": "Note GPA, attendance, and annual review requirements well before semester end.",
+          "ur": "حاضری، جی پی اے اور سالانہ جائزہ شرائط بروقت نوٹ کریں۔",
+          "zh": "提前了解出勤率、绩点与年度评审时间要求。"
+        },
+        "requiredDocuments": [],
+        "sourceIds": [
+          "src_csc"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "task_30",
+        "phase": "month_3",
+        "daysFromArrival": 88,
+        "title": {
+          "en": "Share verified tip back to Sanad community",
+          "ur": "سند کمیونٹی میں مفید تجربہ شیئر کریں",
+          "zh": "向信途社区回馈经验记录"
+        },
+        "description": {
+          "en": "Help future students by submitting anonymized lessons with official sources.",
+          "ur": "آئندہ طلبہ کی مدد کے لیے گمنام اور باحوالہ تجربہ جمع کروائیں۔",
+          "zh": "提交带来源的匿名经验，帮助后续抵华同学。"
+        },
+        "requiredDocuments": [],
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "appliesTo": [
+          "all"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      }
+    ],
+    "glossaryTerms": [
+      {
+        "id": "gl_1",
+        "chinese": "居留许可",
+        "pinyin": "jū liú xǔ kě",
+        "meaningByLanguage": {
+          "en": "Residence Permit",
+          "ur": "رہائشی پرمٹ",
+          "zh": "居留许可"
+        },
+        "usageExample": {
+          "chinese": "我想办理学习居留许可。",
+          "pinyin": "Wǒ xiǎng bànlǐ xuéxí jūliú xǔkě.",
+          "meaning": {
+            "en": "I would like to apply for a study residence permit.",
+            "ur": "میں تعلیمی رہائشی پرمٹ بنوانا چاہتا ہوں۔",
+            "zh": "我想办理学习居留许可。"
+          }
+        },
+        "category": "visa",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_2",
+        "chinese": "住宿登记表",
+        "pinyin": "zhù sù dēng jì biǎo",
+        "meaningByLanguage": {
+          "en": "Accommodation Registration Form",
+          "ur": "رہائشی رجسٹریشن فارم",
+          "zh": "临时住宿登记表"
+        },
+        "usageExample": {
+          "chinese": "请问可以打印住宿登记表吗？",
+          "pinyin": "Qǐngwèn kěyǐ dǎyìn zhùsù dēngjìbiǎo ma?",
+          "meaning": {
+            "en": "Could I print my accommodation registration form?",
+            "ur": "کیا میں رہائشی رجسٹریشن فارم پرنٹ کر سکتا ہوں؟",
+            "zh": "请问可以打印住宿登记表吗？"
+          }
+        },
+        "category": "visa",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_3",
+        "chinese": "在读证明",
+        "pinyin": "zài dú zhèng míng",
+        "meaningByLanguage": {
+          "en": "Enrollment Verification Letter",
+          "ur": "طالب علم ہونے کی تصدیق",
+          "zh": "在读证明"
+        },
+        "usageExample": {
+          "chinese": "银行需要我的在读证明。",
+          "pinyin": "Yínháng xūyào wǒ de zàidú zhèngmíng.",
+          "meaning": {
+            "en": "The bank needs my enrollment letter.",
+            "ur": "بینک کو میرے داخلہ تصدیقی خط کی ضرورت ہے۔",
+            "zh": "银行需要我的在读证明。"
+          }
+        },
+        "category": "university",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_4",
+        "chinese": "国际学生办公室",
+        "pinyin": "guó jì xué shēng bàn gōng shì",
+        "meaningByLanguage": {
+          "en": "International Student Office",
+          "ur": "بین الاقوامی طلبہ کا دفتر",
+          "zh": "国际学生办公室"
+        },
+        "usageExample": {
+          "chinese": "国际学生办公室在哪栋楼？",
+          "pinyin": "Guójì xuéshēng bàngōngshì zài nǎ dòng lóu?",
+          "meaning": {
+            "en": "Which building is the International Student Office in?",
+            "ur": "بین الاقوامی طلبہ کا دفتر کس عمارت میں ہے؟",
+            "zh": "国际学生办公室在哪栋楼？"
+          }
+        },
+        "category": "university",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_5",
+        "chinese": "校园卡",
+        "pinyin": "xiào yuán kǎ",
+        "meaningByLanguage": {
+          "en": "Campus Card",
+          "ur": "کیمپس کارڈ",
+          "zh": "校园卡"
+        },
+        "usageExample": {
+          "chinese": "我要给校园卡充值。",
+          "pinyin": "Wǒ yào gěi xiàoyuánkǎ chōngzhí.",
+          "meaning": {
+            "en": "I want to top up my campus card.",
+            "ur": "میں کیمپس کارڈ میں بیلنس ڈالنا چاہتا ہوں۔",
+            "zh": "我要给校园卡充值。"
+          }
+        },
+        "category": "university",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_6",
+        "chinese": "奖学金",
+        "pinyin": "jiǎng xué jīn",
+        "meaningByLanguage": {
+          "en": "Scholarship",
+          "ur": "اسکالرشپ",
+          "zh": "奖学金"
+        },
+        "usageExample": {
+          "chinese": "奖学金年度评审是什么时候？",
+          "pinyin": "Jiǎngxuéjīn niándù píngshěn shì shénme shíhou?",
+          "meaning": {
+            "en": "When is the annual scholarship review?",
+            "ur": "اسکالرشپ کا سالانہ جائزہ کب ہوتا ہے؟",
+            "zh": "奖学金年度评审是什么时候？"
+          }
+        },
+        "category": "university",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_7",
+        "chinese": "开户",
+        "pinyin": "kāi hù",
+        "meaningByLanguage": {
+          "en": "Open a bank account",
+          "ur": "بینک اکاؤنٹ کھولنا",
+          "zh": "开户"
+        },
+        "usageExample": {
+          "chinese": "我想用护照开户。",
+          "pinyin": "Wǒ xiǎng yòng hùzhào kāihù.",
+          "meaning": {
+            "en": "I want to open an account with my passport.",
+            "ur": "میں پاسپورٹ پر اکاؤنٹ کھولنا چاہتا ہوں۔",
+            "zh": "我想用护照开户。"
+          }
+        },
+        "category": "banking",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_8",
+        "chinese": "银行卡",
+        "pinyin": "yín háng kǎ",
+        "meaningByLanguage": {
+          "en": "Bank card",
+          "ur": "بینک کارڈ",
+          "zh": "银行卡"
+        },
+        "usageExample": {
+          "chinese": "请问可以绑定银行卡吗？",
+          "pinyin": "Qǐngwèn kěyǐ bǎngdìng yínhángkǎ ma?",
+          "meaning": {
+            "en": "Can I link my bank card here?",
+            "ur": "کیا میں اپنا بینک کارڈ منسلک کر سکتا ہوں؟",
+            "zh": "请问可以绑定银行卡吗？"
+          }
+        },
+        "category": "banking",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_9",
+        "chinese": "学费",
+        "pinyin": "xué fèi",
+        "meaningByLanguage": {
+          "en": "Tuition fee",
+          "ur": "ٹیوشن فیس",
+          "zh": "学费"
+        },
+        "usageExample": {
+          "chinese": "请给我学费缴费收据。",
+          "pinyin": "Qǐng gěi wǒ xuéfèi jiǎofèi shōujù.",
+          "meaning": {
+            "en": "Please give me the tuition payment receipt.",
+            "ur": "براہ مہربانی مجھے ٹیوشن فیس کی رسید دیں۔",
+            "zh": "请给我学费缴费收据。"
+          }
+        },
+        "category": "banking",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_10",
+        "chinese": "收据",
+        "pinyin": "shōu jù",
+        "meaningByLanguage": {
+          "en": "Official receipt",
+          "ur": "رسید",
+          "zh": "收据"
+        },
+        "usageExample": {
+          "chinese": "我需要这张收据报销。",
+          "pinyin": "Wǒ xūyào zhè zhāng shōujù bàoxiāo.",
+          "meaning": {
+            "en": "I need this receipt for reimbursement.",
+            "ur": "مجھے یہ رسید جمع کروانے کے لیے چاہیے۔",
+            "zh": "我需要这张收据报销。"
+          }
+        },
+        "category": "banking",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_11",
+        "chinese": "留学生宿舍",
+        "pinyin": "liú xué shēng sù shè",
+        "meaningByLanguage": {
+          "en": "International student dormitory",
+          "ur": "بین الاقوامی طلبہ ہاسٹل",
+          "zh": "留学生宿舍"
+        },
+        "usageExample": {
+          "chinese": "请问留学生宿舍管理处在哪里？",
+          "pinyin": "Qǐngwèn liúxuéshēng sùshè guǎnlǐchù zài nǎlǐ?",
+          "meaning": {
+            "en": "Where is the international dormitory desk?",
+            "ur": "بین الاقوامی ہاسٹل کا دفتر کہاں ہے؟",
+            "zh": "请问留学生宿舍管理处在哪里？"
+          }
+        },
+        "category": "housing",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_12",
+        "chinese": "押金",
+        "pinyin": "yā jīn",
+        "meaningByLanguage": {
+          "en": "Security deposit",
+          "ur": "سیکیورٹی ڈپازٹ",
+          "zh": "押金"
+        },
+        "usageExample": {
+          "chinese": "退房时押金怎么退还？",
+          "pinyin": "Tuìfáng shí yājīn zěnme tuìhuán?",
+          "meaning": {
+            "en": "How is the deposit refunded on move-out?",
+            "ur": "کمرہ خالی کرتے وقت ڈپازٹ کیسے واپس ملے گا؟",
+            "zh": "退房时押金怎么退还？"
+          }
+        },
+        "category": "housing",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_13",
+        "chinese": "水电费",
+        "pinyin": "shuǐ diàn fèi",
+        "meaningByLanguage": {
+          "en": "Water and electricity bill",
+          "ur": "پانی اور بجلی کا بل",
+          "zh": "水电费"
+        },
+        "usageExample": {
+          "chinese": "宿舍水电费在哪里交？",
+          "pinyin": "Sùshè shuǐdiànfèi zài nǎlǐ jiāo?",
+          "meaning": {
+            "en": "Where do I pay dorm utility bills?",
+            "ur": "ہاسٹل کے بجلی اور پانی کے بل کہاں جمع ہوں گے؟",
+            "zh": "宿舍水电费在哪里交？"
+          }
+        },
+        "category": "housing",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_14",
+        "chinese": "体检",
+        "pinyin": "tǐ jiǎn",
+        "meaningByLanguage": {
+          "en": "Physical examination",
+          "ur": "طبی معائنہ",
+          "zh": "体检"
+        },
+        "usageExample": {
+          "chinese": "我来预约留学生体检验证。",
+          "pinyin": "Wǒ lái yùyuē liúxuéshēng tǐjiǎn yànzhèng.",
+          "meaning": {
+            "en": "I am here to book student health verification.",
+            "ur": "میں طلبہ طبی معائنے کی تصدیق کا وقت لینے آیا ہوں۔",
+            "zh": "我来预约留学生体检验证。"
+          }
+        },
+        "category": "health",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_15",
+        "chinese": "医疗保险",
+        "pinyin": "yī liáo bǎo xiǎn",
+        "meaningByLanguage": {
+          "en": "Medical insurance",
+          "ur": "طبی انشورنس",
+          "zh": "医疗保险"
+        },
+        "usageExample": {
+          "chinese": "看病可以用这个医疗保险吗？",
+          "pinyin": "Kànbìng kěyǐ yòng zhège yīliáo bǎoxiǎn ma?",
+          "meaning": {
+            "en": "Can I use this medical insurance for treatment?",
+            "ur": "کیا میں علاج کے لیے یہ انشورنس استعمال کر سکتا ہوں؟",
+            "zh": "看病可以用这个医疗保险吗？"
+          }
+        },
+        "category": "health",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_16",
+        "chinese": "校医院",
+        "pinyin": "xiào yī yuàn",
+        "meaningByLanguage": {
+          "en": "Campus clinic / hospital",
+          "ur": "کیمپس ہسپتال / کلینک",
+          "zh": "校医院"
+        },
+        "usageExample": {
+          "chinese": "我不太舒服，想去校医院。",
+          "pinyin": "Wǒ bù tài shūfu, xiǎng qù xiào yīyuàn.",
+          "meaning": {
+            "en": "I feel unwell and would like to visit the campus clinic.",
+            "ur": "میری طبیعت ٹھیک نہیں، میں کیمپس کلینک جانا چاہتا ہوں۔",
+            "zh": "我不太舒服，想去校医院。"
+          }
+        },
+        "category": "health",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_17",
+        "chinese": "清真食堂",
+        "pinyin": "qīng zhēn shí táng",
+        "meaningByLanguage": {
+          "en": "Halal canteen",
+          "ur": "حلال کینٹین",
+          "zh": "清真食堂"
+        },
+        "usageExample": {
+          "chinese": "请问学校有清真食堂吗？",
+          "pinyin": "Qǐngwèn xuéxiào yǒu qīngzhēn shítáng ma?",
+          "meaning": {
+            "en": "Does the campus have a halal canteen?",
+            "ur": "کیا کیمپس میں حلال کینٹین موجود ہے؟",
+            "zh": "请问学校有清真食堂吗？"
+          }
+        },
+        "category": "daily",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_18",
+        "chinese": "护照",
+        "pinyin": "hù zhào",
+        "meaningByLanguage": {
+          "en": "Passport",
+          "ur": "پاسپورٹ",
+          "zh": "护照"
+        },
+        "usageExample": {
+          "chinese": "这是我的护照原件。",
+          "pinyin": "Zhè shì wǒ de hùzhào yuánjiàn.",
+          "meaning": {
+            "en": "This is my original passport.",
+            "ur": "یہ میرا اصل پاسپورٹ ہے۔",
+            "zh": "这是我的护照原件。"
+          }
+        },
+        "category": "visa",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_19",
+        "chinese": "复印",
+        "pinyin": "fù yìn",
+        "meaningByLanguage": {
+          "en": "Photocopy",
+          "ur": "فوٹو کاپی",
+          "zh": "复印"
+        },
+        "usageExample": {
+          "chinese": "请问这里可以复印护照吗？",
+          "pinyin": "Qǐngwèn zhèlǐ kěyǐ fùyìn hùzhào ma?",
+          "meaning": {
+            "en": "Can I photocopy my passport here?",
+            "ur": "کیا میں یہاں پاسپورٹ کی کاپی کروا سکتا ہوں؟",
+            "zh": "请问这里可以复印护照吗？"
+          }
+        },
+        "category": "daily",
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "gl_20",
+        "chinese": "电话卡",
+        "pinyin": "diàn huà kǎ",
+        "meaningByLanguage": {
+          "en": "Phone SIM card",
+          "ur": "موبائل سم کارڈ",
+          "zh": "电话卡"
+        },
+        "usageExample": {
+          "chinese": "我想办一张学生套餐电话卡。",
+          "pinyin": "Wǒ xiǎng bàn yī zhāng xuéshēng tàocān diànhuàkǎ.",
+          "meaning": {
+            "en": "I would like a student plan SIM card.",
+            "ur": "میں اسٹوڈنٹ پیکج والی سم لینا چاہتا ہوں۔",
+            "zh": "我想办一张学生套餐电话卡。"
+          }
+        },
+        "category": "daily",
+        "isSample": true,
+        "status": "needs_review"
+      }
+    ],
+    "costItems": [
+      {
+        "id": "cost_1",
+        "category": "housing",
+        "label": {
+          "en": "Campus dorm (Wuhan sample)",
+          "ur": "کیمپس ہاسٹل (ووہان نمونہ)",
+          "zh": "校内宿舍（武汉示例）"
+        },
+        "rangeLow": 600,
+        "rangeHigh": 1200,
+        "currency": "CNY",
+        "city": "Wuhan",
+        "period": "month",
+        "sourceIds": [
+          "src_hust"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "cost_2",
+        "category": "food",
+        "label": {
+          "en": "Campus canteen & groceries (Wuhan sample)",
+          "ur": "کینٹین اور راشن (ووہان نمونہ)",
+          "zh": "食堂与采购（武汉示例）"
+        },
+        "rangeLow": 900,
+        "rangeHigh": 1600,
+        "currency": "CNY",
+        "city": "Wuhan",
+        "period": "month",
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "cost_3",
+        "category": "transport",
+        "label": {
+          "en": "Metro & local bike (Wuhan sample)",
+          "ur": "میٹرو اور بائیک (ووہان نمونہ)",
+          "zh": "地铁与骑行（武汉示例）"
+        },
+        "rangeLow": 100,
+        "rangeHigh": 250,
+        "currency": "CNY",
+        "city": "Wuhan",
+        "period": "month",
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "cost_4",
+        "category": "utilities",
+        "label": {
+          "en": "Electricity, water & laundry",
+          "ur": "بجلی، پانی اور لانڈری",
+          "zh": "水电与洗衣"
+        },
+        "rangeLow": 100,
+        "rangeHigh": 220,
+        "currency": "CNY",
+        "city": "Wuhan",
+        "period": "month",
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "cost_5",
+        "category": "housing",
+        "label": {
+          "en": "Student housing (Beijing sample)",
+          "ur": "طلبہ رہائش (بیجنگ نمونہ)",
+          "zh": "学生住宿（北京示例）"
+        },
+        "rangeLow": 1000,
+        "rangeHigh": 2400,
+        "currency": "CNY",
+        "city": "Beijing",
+        "period": "month",
+        "sourceIds": [
+          "src_tsinghua"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "cost_6",
+        "category": "food",
+        "label": {
+          "en": "Daily meals & groceries (Beijing sample)",
+          "ur": "روزمرہ خوراک (بیجنگ نمونہ)",
+          "zh": "日常餐饮（北京示例）"
+        },
+        "rangeLow": 1200,
+        "rangeHigh": 2000,
+        "currency": "CNY",
+        "city": "Beijing",
+        "period": "month",
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "cost_7",
+        "category": "housing",
+        "label": {
+          "en": "Student housing (Chengdu sample)",
+          "ur": "طلبہ رہائش (چنگڈو نمونہ)",
+          "zh": "学生住宿（成都示例）"
+        },
+        "rangeLow": 500,
+        "rangeHigh": 1100,
+        "currency": "CNY",
+        "city": "Chengdu",
+        "period": "month",
+        "sourceIds": [
+          "src_scu"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "cost_8",
+        "category": "food",
+        "label": {
+          "en": "Daily meals & groceries (Chengdu sample)",
+          "ur": "روزمرہ خوراک (چنگڈو نمونہ)",
+          "zh": "日常餐饮（成都示例）"
+        },
+        "rangeLow": 850,
+        "rangeHigh": 1500,
+        "currency": "CNY",
+        "city": "Chengdu",
+        "period": "month",
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "cost_9",
+        "category": "connectivity",
+        "label": {
+          "en": "Mobile data & SIM plan",
+          "ur": "موبائل ڈیٹا اور سم پیکج",
+          "zh": "手机流量套餐"
+        },
+        "rangeLow": 40,
+        "rangeHigh": 90,
+        "currency": "CNY",
+        "city": "All",
+        "period": "month",
+        "sourceIds": [
+          "src_alumni_notes"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "cost_10",
+        "category": "insurance",
+        "label": {
+          "en": "Annual student medical insurance (sample)",
+          "ur": "سالانہ طبی انشورنس (نمونہ)",
+          "zh": "年度学生医疗保险（示例）"
+        },
+        "rangeLow": 800,
+        "rangeHigh": 1000,
+        "currency": "CNY",
+        "city": "All",
+        "period": "year",
+        "sourceIds": [
+          "src_hust"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      }
+    ],
+    "scamRedFlags": [
+      {
+        "id": "rf_1",
+        "title": {
+          "en": "Guaranteed visa promise",
+          "ur": "گارنٹی شدہ ویزا کا وعدہ",
+          "zh": "承诺包过签证"
+        },
+        "pattern": {
+          "en": "Claims 100% visa approval or fixed fast turnaround.",
+          "ur": "100 فیصد ویزا منظوری یا مخصوص دنوں کی ضمانت۔",
+          "zh": "声称 100% 出签或固定天数必过。"
+        },
+        "explanation": {
+          "en": "Only embassies decide visas; no agent can guarantee approval.",
+          "ur": "ویزا کا فیصلہ صرف سفارت خانہ کرتا ہے، کوئی ایجنٹ ضمانت نہیں دے سکتا۔",
+          "zh": "签证审批权仅属使领馆，任何中介都无法保证。"
+        },
+        "keywords": [
+          "guaranteed visa",
+          "100% visa",
+          "visa in 7 days",
+          "گارنٹی شدہ ویزا",
+          "包过",
+          "保证出签"
+        ],
+        "severity": "high",
+        "sourceIds": [
+          "src_safety",
+          "src_visa"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "rf_2",
+        "title": {
+          "en": "Urgent processing fee demand",
+          "ur": "فوری پروسیسنگ فیس کا مطالبہ",
+          "zh": "催促立即缴纳手续费"
+        },
+        "pattern": {
+          "en": "Pressures you to pay immediately to \"hold a seat\".",
+          "ur": "نشست محفوظ کرنے کے لیے ابھی فیس جمع کروانے کا دباؤ۔",
+          "zh": "催促立刻转账“锁定名额”。"
+        },
+        "explanation": {
+          "en": "Official admissions never demand rushed transfers over chat apps.",
+          "ur": "سرکاری یونیورسٹیاں چیٹ کے ذریعے فوری ادائیگی کا تقاضا نہیں کرتیں۔",
+          "zh": "正规高校不会通过聊天催促转账锁位。"
+        },
+        "keywords": [
+          "pay now",
+          "processing fee",
+          "reserve your seat",
+          "urgent fee",
+          "ابھی فیس",
+          "手续费",
+          "锁定名额"
+        ],
+        "severity": "high",
+        "sourceIds": [
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "rf_3",
+        "title": {
+          "en": "Personal bank account payment",
+          "ur": "ذاتی بینک اکاؤنٹ میں ادائیگی",
+          "zh": "要求转入个人账户"
+        },
+        "pattern": {
+          "en": "Asks for tuition or deposits to an individual account.",
+          "ur": "ٹیوشن یا ڈپازٹ ذاتی اکاؤنٹ میں بھیجنے کی ہدایت۔",
+          "zh": "要求将学费或押金打入个人银行卡。"
+        },
+        "explanation": {
+          "en": "Always verify payments directly on official university accounts.",
+          "ur": "ہمیشہ یونیورسٹی کے سرکاری بینک اکاؤنٹ کی تصدیق کریں۔",
+          "zh": "所有费用必须核对高校官方对公账户。"
+        },
+        "keywords": [
+          "personal account",
+          "personal bank",
+          "mobile wallet",
+          "ذاتی اکاؤنٹ",
+          "个人账户",
+          "私人转账"
+        ],
+        "severity": "high",
+        "sourceIds": [
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "rf_4",
+        "title": {
+          "en": "Guaranteed full scholarship",
+          "ur": "مکمل اسکالرشپ کی یقینی ضمانت",
+          "zh": "承诺百分百拿全额奖学金"
+        },
+        "pattern": {
+          "en": "Sells \"reserved\" national or university scholarship slots.",
+          "ur": "سرکاری اسکالرشپ کی \"محفوظ\" سیٹیں بیچنے کا دعویٰ۔",
+          "zh": "兜售所谓“内定”奖学金名额。"
+        },
+        "explanation": {
+          "en": "Scholarships are reviewed by official committees, never sold.",
+          "ur": "اسکالرشپس کمیٹیاں میرٹ پر دیتی ہیں، یہ بکتی نہیں۔",
+          "zh": "奖学金由官方评审决定，绝不可购买。"
+        },
+        "keywords": [
+          "guaranteed scholarship",
+          "100% scholarship",
+          "reserved slot",
+          "内定",
+          "保证奖学金"
+        ],
+        "severity": "high",
+        "sourceIds": [
+          "src_csc",
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "rf_5",
+        "title": {
+          "en": "Edited or non-portal offer letter",
+          "ur": "غیر سرکاری یا مشکوک داخلہ لیٹر",
+          "zh": "非官网可查的录取通知"
+        },
+        "pattern": {
+          "en": "Offer arrives only as a forwarded image with no portal login.",
+          "ur": "داخلہ صرف تصویر کے طور پر ملتا ہے، پورٹل پر ریکارڈ نہیں۔",
+          "zh": "仅发送图片且官方系统无法查验。"
+        },
+        "explanation": {
+          "en": "Verify every admission letter through the official portal or office email.",
+          "ur": "ہر داخلہ لیٹر کو سرکاری پورٹل یا ای میل سے تصدیق کریں۔",
+          "zh": "务必登录高校官方系统核验录取状态。"
+        },
+        "keywords": [
+          "no portal",
+          "skip portal",
+          "unofficial offer",
+          "fake offer",
+          "无官网"
+        ],
+        "severity": "high",
+        "sourceIds": [
+          "src_hust",
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "rf_6",
+        "title": {
+          "en": "Asking for original passport over mail early",
+          "ur": "وقت سے پہلے اصل پاسپورٹ مانگنا",
+          "zh": "提前索要护照原件"
+        },
+        "pattern": {
+          "en": "Requests mailing your original passport before official visa steps.",
+          "ur": "سرکاری ویزا مرحلے سے پہلے اصل پاسپورٹ بھیجنے کا مطالبہ۔",
+          "zh": "未到正规签证阶段即要求邮寄护照原件。"
+        },
+        "explanation": {
+          "en": "Keep your passport with you except during verified consular submission.",
+          "ur": "مصدقہ قونصلر مرحلے کے سوا پاسپورٹ ہمیشہ اپنے پاس رکھیں۔",
+          "zh": "除正规领馆递签外，切勿交出护照原件。"
+        },
+        "keywords": [
+          "original passport",
+          "mail passport",
+          "passport scan",
+          "پاسپورٹ اسکین",
+          "护照原件"
+        ],
+        "severity": "high",
+        "sourceIds": [
+          "src_visa",
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "rf_7",
+        "title": {
+          "en": "No interview / no documents required",
+          "ur": "بغیر دستاویزات یا انٹرویو داخلہ",
+          "zh": "免材料免面试直接录取"
+        },
+        "pattern": {
+          "en": "Claims transcripts, language checks, or rules can be bypassed.",
+          "ur": "دعویٰ کہ تعلیمی اسناد یا زبان کی شرط کے بغیر داخلہ مل جائے گا۔",
+          "zh": "声称无需成绩单或语言审核即可录取。"
+        },
+        "explanation": {
+          "en": "Accredited universities require documented eligibility review.",
+          "ur": "مصدقہ یونیورسٹیاں ہمیشہ باقاعدہ دستاویزات کی جانچ کرتی ہیں۔",
+          "zh": "正规高校均严格审核申请材料。"
+        },
+        "keywords": [
+          "no documents",
+          "skip exam",
+          "no transcripts",
+          "免材料",
+          "免审核"
+        ],
+        "severity": "medium",
+        "sourceIds": [
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "rf_8",
+        "title": {
+          "en": "Refusal to share official source link",
+          "ur": "سرکاری لنک دینے سے انکار",
+          "zh": "拒绝提供官方链接"
+        },
+        "pattern": {
+          "en": "Avoids sharing .edu.cn or official embassy URLs.",
+          "ur": "سرکاری ویب سائٹ کا لنک دینے سے گریز۔",
+          "zh": "回避提供高校官网或官方公告链接。"
+        },
+        "explanation": {
+          "en": "Trustworthy advisors readily point you to official written rules.",
+          "ur": "مستند مشیر ہمیشہ سرکاری تحریری اصول فراہم کرتے ہیں۔",
+          "zh": "正规渠道乐于提供官方原文链接。"
+        },
+        "keywords": [
+          "trust me",
+          "secret link",
+          "no website",
+          "私聊内部"
+        ],
+        "severity": "medium",
+        "sourceIds": [
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "rf_9",
+        "title": {
+          "en": "Promises of full-time student work pay",
+          "ur": "طلبہ ویزا پر فل ٹائم کمائی کا وعدہ",
+          "zh": "承诺学生签全职打工高薪"
+        },
+        "pattern": {
+          "en": "Claims you can easily cover all tuition through off-campus work.",
+          "ur": "دعویٰ کہ آپ آسانی سے کما کر ساری فیس پوری کر سکتے ہیں۔",
+          "zh": "宣称持学习签可轻松打工覆盖全部学费。"
+        },
+        "explanation": {
+          "en": "Student work rules are strictly regulated; plan full funding first.",
+          "ur": "طلبہ کے کام کرنے کے سخت اصول ہوتے ہیں، پہلے فنڈنگ کا انتظام کریں۔",
+          "zh": "国际学生打工受严格法规限制，请勿以此作为资金担保。"
+        },
+        "keywords": [
+          "guaranteed job",
+          "earn tuition",
+          "full-time work",
+          "高薪打工",
+          "包工作"
+        ],
+        "severity": "high",
+        "sourceIds": [
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "rf_10",
+        "title": {
+          "en": "Secrecy or pressure not to ask family",
+          "ur": "خاندان سے چھپانے کا دباؤ",
+          "zh": "要求对家人保密"
+        },
+        "pattern": {
+          "en": "Tells you not to discuss terms with parents or official offices.",
+          "ur": "والدین یا یونیورسٹی دفتر سے مشورہ نہ کرنے کا کہنا۔",
+          "zh": "提醒你不要告诉父母或联系学校核实。"
+        },
+        "explanation": {
+          "en": "Legitimate opportunities welcome verification with families and offices.",
+          "ur": "درست مواقع کی تصدیق والدین اور دفاتر سے کی جا سکتی ہے۔",
+          "zh": "正规申请随时欢迎家人及校方共同核实。"
+        },
+        "keywords": [
+          "don’t tell",
+          "keep secret",
+          "do not contact university",
+          "不要告诉家人",
+          "保密"
+        ],
+        "severity": "high",
+        "sourceIds": [
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "rf_11",
+        "title": {
+          "en": "Password or OTP request",
+          "ur": "پاس ورڈ یا OTP کا مطالبہ",
+          "zh": "索要账号密码或验证码"
+        },
+        "pattern": {
+          "en": "Asks for your portal password, email login, or verification code.",
+          "ur": "پورٹل پاس ورڈ، ای میل لاگ ان یا او ٹی پی مانگنا۔",
+          "zh": "索要网申密码、邮箱登录或短信验证码。"
+        },
+        "explanation": {
+          "en": "Never share logins or one-time codes with any third party.",
+          "ur": "اپنا پاس ورڈ یا کوڈ کبھی کسی تیسرے شخص کو نہ دیں۔",
+          "zh": "切勿向任何第三方透露密码或验证码。"
+        },
+        "keywords": [
+          "password",
+          "otp",
+          "verification code",
+          "پاس ورڈ",
+          "验证码",
+          "密码"
+        ],
+        "severity": "high",
+        "sourceIds": [
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "rf_12",
+        "title": {
+          "en": "No written refund or contract terms",
+          "ur": "تحریری معاہدے یا واپسی پالیسی کی عدم موجودگی",
+          "zh": "无书面合同或退费条款"
+        },
+        "pattern": {
+          "en": "Verbal-only fee promises with vague refund conditions.",
+          "ur": "صرف زبانی وعدے اور واپسی کی کوئی واضح شرط نہیں۔",
+          "zh": "仅作口头承诺，缺少正规退费说明。"
+        },
+        "explanation": {
+          "en": "Avoid paying for services lacking clear written agreements and receipts.",
+          "ur": "تحریری معاہدے اور رسید کے بغیر کوئی ادائیگی نہ کریں۔",
+          "zh": "无正规书面协议与收据的服务请勿付款。"
+        },
+        "keywords": [
+          "no receipt",
+          "non-refundable cash",
+          "verbal agreement",
+          "无合同",
+          "口头承诺"
+        ],
+        "severity": "medium",
+        "sourceIds": [
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      }
+    ],
+    "safetyContacts": [
+      {
+        "id": "safe_campus",
+        "category": "campus",
+        "label": {
+          "en": "University International Student Office (Admin to populate)",
+          "ur": "یونیورسٹی انٹرنیشنل اسٹوڈنٹ آفس (ایڈمن درج کریں گے)",
+          "zh": "高校国际学生办公室（待管理员填写真实号码）"
+        },
+        "value": "To be populated with verified entry",
+        "notes": {
+          "en": "Administrators should insert the verified office phone, email, and building address.",
+          "ur": "ایڈمن کو یہاں مصدقہ دفتر کا فون، ای میل اور پتہ شامل کرنا چاہیے۔",
+          "zh": "管理员应在此填入经过核实的办公电话、邮箱与地址。"
+        },
+        "sourceIds": [
+          "src_hust"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "safe_embassy",
+        "category": "embassy",
+        "label": {
+          "en": "Home Country Embassy / Consular Desk (Admin to populate)",
+          "ur": "سفارت خانہ / قونصلر ڈیسک (ایڈمن درج کریں گے)",
+          "zh": "驻华使领馆领事保护窗口（待管理员填写真实号码）"
+        },
+        "value": "To be populated with verified entry",
+        "notes": {
+          "en": "Replace placeholder with official embassy emergency contact published on government sites.",
+          "ur": "اسے سرکاری ویب سائٹ پر شائع شدہ مصدقہ ایمرجنسی رابطے سے تبدیل کریں۔",
+          "zh": "请替换为官方政府网站公布的领事保护联系方式。"
+        },
+        "sourceIds": [
+          "src_visa"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      },
+      {
+        "id": "safe_emergency",
+        "category": "emergency",
+        "label": {
+          "en": "Local Police / Medical / Fire Emergency (Verify before use)",
+          "ur": "مقامی پولیس / طبی / فائر ایمرجنسی (استعمال سے پہلے تصدیق کریں)",
+          "zh": "当地报警/医疗/火警电话（使用前请核实）"
+        },
+        "value": "Admin verification required",
+        "notes": {
+          "en": "Local emergency numbers should be confirmed and pinned by community administrators.",
+          "ur": "مقامی ایمرجنسی نمبر کمیونٹی ایڈمن کے ذریعے تصدیق کیے جائیں۔",
+          "zh": "当地紧急电话需由社区管理员核实并置顶。"
+        },
+        "sourceIds": [
+          "src_safety"
+        ],
+        "isSample": true,
+        "status": "needs_review"
+      }
+    ]
+  },
+  "communityThreads": [
+    {
+      "id": "thr_1",
+      "title": "Sample: How early should I prepare physical exam papers before X1 visa?",
+      "body": "I am applying for a master’s intake and wondering when to book the physical examination clinic so the report stays valid for both visa and arrival.",
+      "language": "en",
+      "tags": [
+        "visa",
+        "health",
+        "pre-arrival"
+      ],
+      "authorRole": "student",
+      "authorLabel": "Student M.N. (Sample)",
+      "status": "answered",
+      "flagCount": 0,
+      "createdAt": "2026-10-12",
+      "isSample": true,
+      "answers": [
+        {
+          "id": "ans_1a",
+          "authorRole": "alumni",
+          "authorLabel": "Alumni A.K. (Sample)",
+          "body": "In my intake, doing it roughly 4–6 weeks before visa submission gave enough time. Always verify the exact validity period on your consular checklist.",
+          "sourceIds": [
+            "src_visa"
+          ],
+          "helpfulCount": 9,
+          "isAccepted": true,
+          "createdAt": "2026-10-13"
+        },
+        {
+          "id": "ans_1b",
+          "authorRole": "alumni",
+          "authorLabel": "Alumni S.M. (Sample)",
+          "body": "From my own experience, bring extra stamped copies because the campus clinic may still ask for a verification visit after arrival.",
+          "sourceIds": [],
+          "helpfulCount": 4,
+          "isAccepted": false,
+          "createdAt": "2026-10-14"
+        }
+      ]
+    },
+    {
+      "id": "thr_2",
+      "title": "Sample: First-week banking checklist in Wuhan?",
+      "body": "Which documents made opening a student bank card easiest near HUST?",
+      "language": "en",
+      "tags": [
+        "banking",
+        "wuhan",
+        "arrival"
+      ],
+      "authorRole": "student",
+      "authorLabel": "Student F.A. (Sample)",
+      "status": "answered",
+      "flagCount": 0,
+      "createdAt": "2026-10-18",
+      "isSample": true,
+      "answers": [
+        {
+          "id": "ans_2a",
+          "authorRole": "alumni",
+          "authorLabel": "Alumni A.K. (Sample)",
+          "body": "Passport, enrollment verification letter, accommodation registration slip, and local active SIM number worked smoothly at the branch near campus.",
+          "sourceIds": [
+            "src_alumni_notes"
+          ],
+          "helpfulCount": 7,
+          "isAccepted": true,
+          "createdAt": "2026-10-19"
+        }
+      ]
+    },
+    {
+      "id": "thr_3",
+      "title": "نمونہ: کیا ایجنٹ کے بغیر براہ راست درخواست دینا آسان ہے؟",
+      "body": "کیا پاکستان سے براہ راست یونیورسٹی پورٹل پر اپلائی کرنا محفوظ ہے؟",
+      "language": "ur",
+      "tags": [
+        "admissions",
+        "safety"
+      ],
+      "authorRole": "student",
+      "authorLabel": "طالب علم (نمونہ)",
+      "status": "answered",
+      "flagCount": 0,
+      "createdAt": "2026-10-22",
+      "isSample": true,
+      "answers": [
+        {
+          "id": "ans_3a",
+          "authorRole": "admin",
+          "authorLabel": "Community Moderator (Sample)",
+          "body": "جی ہاں، براہ راست سرکاری پورٹل پر اپلائی کرنے سے فیس اور معلومات دونوں محفوظ رہتی ہیں۔ ہر آخری تاریخ سرکاری ویب سائٹ سے چیک کریں۔",
+          "sourceIds": [
+            "src_csc",
+            "src_safety"
+          ],
+          "helpfulCount": 11,
+          "isAccepted": true,
+          "createdAt": "2026-10-22"
+        }
+      ]
+    },
+    {
+      "id": "thr_4",
+      "title": "示例：武汉校内清真食堂分布情况如何？",
+      "body": "准备秋季入学的同学想了解校内餐饮及周边采买是否方便。",
+      "language": "zh",
+      "tags": [
+        "dietary",
+        "wuhan",
+        "daily-life"
+      ],
+      "authorRole": "student",
+      "authorLabel": "学生代表（示例）",
+      "status": "open",
+      "flagCount": 0,
+      "createdAt": "2026-10-26",
+      "isSample": true,
+      "answers": [
+        {
+          "id": "ans_4a",
+          "authorRole": "alumni",
+          "authorLabel": "校友 S.M.（示例）",
+          "body": "个人经历：校园内及光谷周边均有清真餐饮选择，建议抵校后向迎新学长确认当学期开放窗口。",
+          "sourceIds": [],
+          "helpfulCount": 5,
+          "isAccepted": false,
+          "createdAt": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "id": "thr_5",
+      "title": "Sample: Tips for verifying a forwarded scholarship PDF?",
+      "body": "Someone shared a PDF in a chat group claiming early extra quota. How can I verify if it is real?",
+      "language": "en",
+      "tags": [
+        "safety",
+        "scholarship"
+      ],
+      "authorRole": "student",
+      "authorLabel": "Student R.K. (Sample)",
+      "status": "open",
+      "flagCount": 0,
+      "createdAt": "2026-11-01",
+      "isSample": true,
+      "answers": [
+        {
+          "id": "ans_5a",
+          "authorRole": "admin",
+          "authorLabel": "Community Moderator (Sample)",
+          "body": "Check whether the exact notice appears on the official university or scholarship portal, and paste suspicious claims into Check a Claim.",
+          "sourceIds": [
+            "src_safety",
+            "src_csc"
+          ],
+          "helpfulCount": 8,
+          "isAccepted": false,
+          "createdAt": "2026-11-01"
+        }
+      ]
+    }
+  ]
+}
