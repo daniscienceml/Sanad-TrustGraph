@@ -1,0 +1,6 @@
+{
+  "name": "Sanad 信途 · TrustGraph",
+  "description": "Verified paths for study abroad, in your own language. A trusted community knowledge graph connecting students, alumni, and source-checked resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
