@@ -140,8 +140,12 @@ export function HomePage() {
                 className="h-full w-full object-cover"
               />
             ) : (
-              <div className="flex h-full w-full flex-col items-center justify-center gap-2 p-8 text-[#237A52]">
-                <ShieldCheck className="h-12 w-12" strokeWidth={1.5} />
+              <div className="flex h-full w-full flex-col items-center justify-center gap-3 p-8 text-[#237A52]">
+                <img
+                  src="/assets/aistudio/Sanad-Tu-Concept1-Calligraphic__1__39c4c535.png"
+                  alt="Sanad 信途 logo"
+                  className="h-20 w-20 object-contain rounded-[12px] bg-white p-2 border border-[#D5E8DC]"
+                />
                 <span className="text-sm font-medium">{d.brand}</span>
               </div>
             )}

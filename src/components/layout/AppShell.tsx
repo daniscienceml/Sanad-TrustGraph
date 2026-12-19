@@ -127,9 +127,11 @@ export function AppShell({ children }: { children: ReactNode }) {
             to="/"
             className="flex items-center gap-2 text-[#14352A] font-semibold tracking-tight whitespace-nowrap shrink-0"
           >
-            <span className="flex h-8 w-8 items-center justify-center rounded-[9px] bg-[#237A52] text-white">
-              <ShieldCheck className="h-4.5 w-4.5" strokeWidth={2} />
-            </span>
+            <img
+              src="/assets/aistudio/Sanad-Tu-Concept1-Calligraphic__1__39c4c535.png"
+              alt="Sanad 信途 logo"
+              className="h-9 w-9 rounded-[9px] bg-white border border-[#D5E8DC] object-contain p-0.5 shrink-0"
+            />
             <span className="text-base">{d.brand}</span>
           </Link>
 
@@ -375,11 +377,18 @@ export function AppShell({ children }: { children: ReactNode }) {
       <footer className="no-print border-t border-[#D5E8DC] bg-white mb-16 lg:mb-0">
         <div className="mx-auto max-w-[1200px] px-4 sm:px-6 py-8">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-            <div className="space-y-1">
-              <p className="text-sm font-semibold text-[#14352A]">
-                {d.brand} · {d.brandSub}
-              </p>
-              <p className="text-xs text-[#4F6B5E] max-w-xl">{d.footerNote}</p>
+            <div className="flex items-start gap-3">
+              <img
+                src="/assets/aistudio/Sanad-Tu-Concept1-Calligraphic__1__39c4c535.png"
+                alt="Sanad 信途 logo"
+                className="h-10 w-10 rounded-[10px] bg-white border border-[#D5E8DC] object-contain p-0.5 shrink-0"
+              />
+              <div className="space-y-1">
+                <p className="text-sm font-semibold text-[#14352A]">
+                  {d.brand} · {d.brandSub}
+                </p>
+                <p className="text-xs text-[#4F6B5E] max-w-xl">{d.footerNote}</p>
+              </div>
             </div>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-[#4F6B5E]">
               <Link to="/how-it-works" className="hover:text-[#237A52]">{d.nav.howItWorks}</Link>

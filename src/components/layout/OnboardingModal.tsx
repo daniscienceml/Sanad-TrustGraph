@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Globe2, MapPin, ShieldCheck } from 'lucide-react';
+import { Globe2, MapPin } from 'lucide-react';
 import { LANGUAGE_LABELS, UI_DICT } from '../../data/i18n';
 import { useAppStore } from '../../store/useAppStore';
 import type { Language, UserProfile } from '../../types/domain';
@@ -27,9 +27,11 @@ export function OnboardingModal() {
       <div className="w-full max-w-lg rounded-[16px] border border-[#D5E8DC] bg-white p-6 shadow-[0_16px_40px_rgba(20,53,42,0.16)] space-y-6">
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
-            <span className="flex h-9 w-9 items-center justify-center rounded-[10px] bg-[#E3F3E9] text-[#237A52]">
-              <ShieldCheck className="h-5 w-5" strokeWidth={1.75} />
-            </span>
+            <img
+              src="/assets/aistudio/Sanad-Tu-Concept1-Calligraphic__1__39c4c535.png"
+              alt="Sanad 信途 logo"
+              className="h-10 w-10 rounded-[10px] bg-white border border-[#D5E8DC] object-contain p-0.5 shrink-0"
+            />
             <div>
               <h2 className="text-lg font-semibold text-[#14352A]">{d.welcome}</h2>
               <p className="text-xs text-[#4F6B5E] tabular-nums">
